@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:15:25.388678+00:00",
+  "generatedAt": "2026-12-02T03:30:13.659450+00:00",
   "meta": {
     "universe": [
       "A200.AX",
@@ -84,26 +84,26 @@
     "1d": [
       "AGVT.AX",
       "AGL.AX",
-      "WRLD.AX",
       "BNKS.AX",
       "BXB.AX",
+      "FAIR.AX",
+      "WRLD.AX",
       "CSL.AX",
-      "SNAS.AX",
       "WES.AX",
       "A200.AX",
+      "SNAS.AX",
       "HETH.AX",
-      "QBE.AX",
-      "FUEL.AX",
       "HACK.AX",
+      "FUEL.AX",
+      "QBE.AX",
       "CNEW.AX",
-      "ETHI.AX",
       "QFN.AX",
-      "FAIR.AX",
-      "HJPN.AX",
+      "ETHI.AX",
       "CRYP.AX",
+      "HJPN.AX",
       "ATEC.AX",
-      "QRE.AX",
       "EVN.AX",
+      "QRE.AX",
       "PNI.AX",
       "OOO.AX",
       "HNDQ.AX",
@@ -122,18 +122,18 @@
       "AGVT.AX",
       "HJPN.AX",
       "ETHI.AX",
-      "FAIR.AX",
       "WES.AX",
       "QFN.AX",
+      "FAIR.AX",
       "CNEW.AX",
       "FUEL.AX",
       "HNDQ.AX",
       "EVN.AX",
       "BHP.AX",
-      "WRLD.AX",
       "AGL.AX",
-      "A200.AX",
       "ACDC.AX",
+      "A200.AX",
+      "WRLD.AX",
       "HACK.AX",
       "OOO.AX",
       "HETH.AX",
@@ -141,13 +141,13 @@
       "BXB.AX",
       "CRYP.AX",
       "QAU.AX",
-      "QBE.AX",
       "GDX.AX",
       "ATEC.AX",
       "ROBO.AX",
-      "SNAS.AX",
       "CLDD.AX",
+      "QBE.AX",
       "LNAS.AX",
+      "SNAS.AX",
       "PNI.AX",
       "QRE.AX",
       "WTC.AX",
@@ -165,7 +165,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 152.04,
+          "lastPrice": 151.75,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -179,7 +179,7 @@
             "top": 144.54,
             "bottom": 142.4,
             "date": "2026-06-09",
-            "distancePct": 4.933,
+            "distancePct": 4.751,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -188,7 +188,7 @@
               "top": 144.54,
               "bottom": 142.4,
               "date": "2026-06-09",
-              "distancePct": 4.933,
+              "distancePct": 4.751,
               "insideZone": false
             },
             {
@@ -196,7 +196,7 @@
               "top": 143.98,
               "bottom": 142.24,
               "date": "2026-05-20",
-              "distancePct": 5.301,
+              "distancePct": 5.12,
               "insideZone": false
             },
             {
@@ -204,7 +204,7 @@
               "top": 141.43,
               "bottom": 139.26,
               "date": "2026-03-23",
-              "distancePct": 6.978,
+              "distancePct": 6.801,
               "insideZone": false
             },
             {
@@ -212,7 +212,7 @@
               "top": 127.73,
               "bottom": 125.6,
               "date": "2025-04-11",
-              "distancePct": 15.989,
+              "distancePct": 15.829,
               "insideZone": false
             },
             {
@@ -220,7 +220,7 @@
               "top": 124.49,
               "bottom": 122.4,
               "date": "2025-04-09",
-              "distancePct": 18.12,
+              "distancePct": 17.964,
               "insideZone": false
             },
             {
@@ -228,7 +228,7 @@
               "top": 112.98,
               "bottom": 112.11,
               "date": "2023-10-30",
-              "distancePct": 25.691,
+              "distancePct": 25.549,
               "insideZone": false
             },
             {
@@ -236,7 +236,7 @@
               "top": 108.3,
               "bottom": 106.57,
               "date": "2022-10-03",
-              "distancePct": 28.769,
+              "distancePct": 28.633,
               "insideZone": false
             },
             {
@@ -244,7 +244,7 @@
               "top": 98.31,
               "bottom": 96.19,
               "date": "2020-06-15",
-              "distancePct": 35.339,
+              "distancePct": 35.216,
               "insideZone": false
             }
           ],
@@ -254,21 +254,21 @@
               "top": 153.23,
               "bottom": 151.99,
               "date": "2026-11-10",
-              "distancePct": 0.0,
-              "insideZone": true
+              "distancePct": 0.158,
+              "insideZone": false
             },
             {
               "kind": "internal",
               "top": 154.34,
               "bottom": 152.66,
               "date": "2026-08-26",
-              "distancePct": 0.408,
+              "distancePct": 0.6,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 152.04,
+          "lastPrice": 151.75,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -282,7 +282,7 @@
             "top": 133.23,
             "bottom": 127.95,
             "date": "2025-03-31",
-            "distancePct": 12.372,
+            "distancePct": 12.204,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -291,7 +291,7 @@
               "top": 133.23,
               "bottom": 127.95,
               "date": "2025-03-31",
-              "distancePct": 12.372,
+              "distancePct": 12.204,
               "insideZone": false
             },
             {
@@ -299,7 +299,7 @@
               "top": 116.22,
               "bottom": 112.11,
               "date": "2023-10-30",
-              "distancePct": 23.56,
+              "distancePct": 23.414,
               "insideZone": false
             },
             {
@@ -307,7 +307,7 @@
               "top": 111.57,
               "bottom": 108.82,
               "date": "2022-09-26",
-              "distancePct": 26.618,
+              "distancePct": 26.478,
               "insideZone": false
             },
             {
@@ -315,7 +315,7 @@
               "top": 111.32,
               "bottom": 108.71,
               "date": "2022-07-11",
-              "distancePct": 26.782,
+              "distancePct": 26.643,
               "insideZone": false
             },
             {
@@ -323,7 +323,7 @@
               "top": 101.17,
               "bottom": 96.9,
               "date": "2020-09-28",
-              "distancePct": 33.458,
+              "distancePct": 33.331,
               "insideZone": false
             },
             {
@@ -331,7 +331,7 @@
               "top": 88.59,
               "bottom": 74.1,
               "date": "2020-03-23",
-              "distancePct": 41.732,
+              "distancePct": 41.621,
               "insideZone": false
             }
           ],
@@ -345,7 +345,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 99.01,
+          "lastPrice": 98.54,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -359,7 +359,7 @@
             "top": 77.0,
             "bottom": 74.71,
             "date": "2025-04-08",
-            "distancePct": 22.23,
+            "distancePct": 21.859,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -368,7 +368,7 @@
               "top": 77.0,
               "bottom": 74.71,
               "date": "2025-04-08",
-              "distancePct": 22.23,
+              "distancePct": 21.859,
               "insideZone": false
             },
             {
@@ -376,7 +376,7 @@
               "top": 42.26,
               "bottom": 41.0,
               "date": "2020-03-23",
-              "distancePct": 57.317,
+              "distancePct": 57.114,
               "insideZone": false
             }
           ],
@@ -386,7 +386,7 @@
               "top": 102.18,
               "bottom": 100.8,
               "date": "2026-11-12",
-              "distancePct": 1.808,
+              "distancePct": 2.293,
               "insideZone": false
             },
             {
@@ -394,7 +394,7 @@
               "top": 103.87,
               "bottom": 102.15,
               "date": "2026-10-28",
-              "distancePct": 3.171,
+              "distancePct": 3.663,
               "insideZone": false
             },
             {
@@ -402,7 +402,7 @@
               "top": 123.32,
               "bottom": 121.51,
               "date": "2026-10-07",
-              "distancePct": 22.725,
+              "distancePct": 23.31,
               "insideZone": false
             },
             {
@@ -410,7 +410,7 @@
               "top": 123.5,
               "bottom": 122.0,
               "date": "2026-09-23",
-              "distancePct": 23.22,
+              "distancePct": 23.808,
               "insideZone": false
             },
             {
@@ -418,7 +418,7 @@
               "top": 126.71,
               "bottom": 125.05,
               "date": "2026-09-09",
-              "distancePct": 26.3,
+              "distancePct": 26.903,
               "insideZone": false
             },
             {
@@ -426,7 +426,7 @@
               "top": 133.27,
               "bottom": 132.05,
               "date": "2026-08-17",
-              "distancePct": 33.37,
+              "distancePct": 34.006,
               "insideZone": false
             },
             {
@@ -434,13 +434,13 @@
               "top": 183.05,
               "bottom": 180.47,
               "date": "2026-06-03",
-              "distancePct": 82.275,
+              "distancePct": 83.144,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 99.01,
+          "lastPrice": 98.54,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -454,7 +454,7 @@
             "top": 86.52,
             "bottom": 84.0,
             "date": "2025-06-02",
-            "distancePct": 12.615,
+            "distancePct": 12.198,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -463,7 +463,7 @@
               "top": 86.52,
               "bottom": 84.0,
               "date": "2025-06-02",
-              "distancePct": 12.615,
+              "distancePct": 12.198,
               "insideZone": false
             },
             {
@@ -471,7 +471,7 @@
               "top": 78.0,
               "bottom": 74.0,
               "date": "2024-08-05",
-              "distancePct": 21.22,
+              "distancePct": 20.844,
               "insideZone": false
             },
             {
@@ -479,7 +479,7 @@
               "top": 48.48,
               "bottom": 41.0,
               "date": "2020-03-23",
-              "distancePct": 51.035,
+              "distancePct": 50.802,
               "insideZone": false
             }
           ],
@@ -489,7 +489,7 @@
               "top": 133.27,
               "bottom": 126.1,
               "date": "2026-08-17",
-              "distancePct": 27.361,
+              "distancePct": 27.968,
               "insideZone": false
             },
             {
@@ -497,7 +497,7 @@
               "top": 180.91,
               "bottom": 173.48,
               "date": "2026-05-04",
-              "distancePct": 75.215,
+              "distancePct": 76.05,
               "insideZone": false
             }
           ]
@@ -510,7 +510,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 9.28,
+          "lastPrice": 9.245,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BULLISH",
@@ -524,7 +524,7 @@
             "top": 9.03,
             "bottom": 8.9,
             "date": "2026-11-23",
-            "distancePct": 2.694,
+            "distancePct": 2.326,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -533,7 +533,7 @@
               "top": 9.03,
               "bottom": 8.9,
               "date": "2026-11-23",
-              "distancePct": 2.694,
+              "distancePct": 2.326,
               "insideZone": false
             },
             {
@@ -541,7 +541,7 @@
               "top": 9.02,
               "bottom": 8.83,
               "date": "2026-10-28",
-              "distancePct": 2.802,
+              "distancePct": 2.434,
               "insideZone": false
             },
             {
@@ -549,7 +549,7 @@
               "top": 8.15,
               "bottom": 7.97,
               "date": "2026-09-28",
-              "distancePct": 12.177,
+              "distancePct": 11.844,
               "insideZone": false
             },
             {
@@ -557,7 +557,7 @@
               "top": 6.9,
               "bottom": 6.73,
               "date": "2023-03-14",
-              "distancePct": 25.647,
+              "distancePct": 25.365,
               "insideZone": false
             }
           ],
@@ -567,7 +567,7 @@
               "top": 9.71,
               "bottom": 9.39,
               "date": "2026-05-04",
-              "distancePct": 1.185,
+              "distancePct": 1.568,
               "insideZone": false
             },
             {
@@ -575,7 +575,7 @@
               "top": 10.63,
               "bottom": 10.45,
               "date": "2025-06-16",
-              "distancePct": 12.608,
+              "distancePct": 13.034,
               "insideZone": false
             },
             {
@@ -583,7 +583,7 @@
               "top": 11.235,
               "bottom": 10.97,
               "date": "2025-05-12",
-              "distancePct": 18.211,
+              "distancePct": 18.659,
               "insideZone": false
             },
             {
@@ -591,7 +591,7 @@
               "top": 11.9,
               "bottom": 11.7,
               "date": "2025-01-17",
-              "distancePct": 26.078,
+              "distancePct": 26.555,
               "insideZone": false
             },
             {
@@ -599,7 +599,7 @@
               "top": 18.21,
               "bottom": 17.92,
               "date": "2020-06-10",
-              "distancePct": 93.103,
+              "distancePct": 93.835,
               "insideZone": false
             },
             {
@@ -607,13 +607,13 @@
               "top": 21.225,
               "bottom": 21.01,
               "date": "2019-12-20",
-              "distancePct": 126.401,
+              "distancePct": 127.258,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 9.28,
+          "lastPrice": 9.245,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BEARISH",
           "internalTrend": "BULLISH",
@@ -627,7 +627,7 @@
             "top": 8.18,
             "bottom": 7.97,
             "date": "2026-09-28",
-            "distancePct": 11.853,
+            "distancePct": 11.52,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -636,7 +636,7 @@
               "top": 8.18,
               "bottom": 7.97,
               "date": "2026-09-28",
-              "distancePct": 11.853,
+              "distancePct": 11.52,
               "insideZone": false
             },
             {
@@ -644,7 +644,7 @@
               "top": 7.0,
               "bottom": 6.73,
               "date": "2023-03-13",
-              "distancePct": 24.569,
+              "distancePct": 24.283,
               "insideZone": false
             }
           ],
@@ -654,7 +654,7 @@
               "top": 10.04,
               "bottom": 9.7,
               "date": "2026-03-30",
-              "distancePct": 4.526,
+              "distancePct": 4.922,
               "insideZone": false
             },
             {
@@ -662,7 +662,7 @@
               "top": 11.235,
               "bottom": 10.31,
               "date": "2025-05-12",
-              "distancePct": 11.099,
+              "distancePct": 11.52,
               "insideZone": false
             },
             {
@@ -670,7 +670,7 @@
               "top": 11.9,
               "bottom": 11.24,
               "date": "2025-01-13",
-              "distancePct": 21.121,
+              "distancePct": 21.579,
               "insideZone": false
             },
             {
@@ -678,7 +678,7 @@
               "top": 23.21,
               "bottom": 21.79,
               "date": "2019-04-22",
-              "distancePct": 134.806,
+              "distancePct": 135.695,
               "insideZone": false
             }
           ]
@@ -691,7 +691,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 40.9,
+          "lastPrice": 40.87,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BULLISH",
@@ -705,7 +705,7 @@
             "top": 40.36,
             "bottom": 40.24,
             "date": "2026-11-16",
-            "distancePct": 1.32,
+            "distancePct": 1.248,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -714,7 +714,7 @@
               "top": 40.36,
               "bottom": 40.24,
               "date": "2026-11-16",
-              "distancePct": 1.32,
+              "distancePct": 1.248,
               "insideZone": false
             },
             {
@@ -722,7 +722,7 @@
               "top": 40.16,
               "bottom": 39.84,
               "date": "2026-10-15",
-              "distancePct": 1.809,
+              "distancePct": 1.737,
               "insideZone": false
             },
             {
@@ -730,7 +730,7 @@
               "top": 38.8,
               "bottom": 38.6,
               "date": "2023-11-01",
-              "distancePct": 5.134,
+              "distancePct": 5.065,
               "insideZone": false
             }
           ],
@@ -740,7 +740,7 @@
               "top": 41.58,
               "bottom": 41.49,
               "date": "2026-06-25",
-              "distancePct": 1.443,
+              "distancePct": 1.517,
               "insideZone": false
             },
             {
@@ -748,7 +748,7 @@
               "top": 41.58,
               "bottom": 41.49,
               "date": "2026-06-25",
-              "distancePct": 1.443,
+              "distancePct": 1.517,
               "insideZone": false
             },
             {
@@ -756,7 +756,7 @@
               "top": 41.66,
               "bottom": 41.6,
               "date": "2026-02-27",
-              "distancePct": 1.711,
+              "distancePct": 1.786,
               "insideZone": false
             },
             {
@@ -764,7 +764,7 @@
               "top": 42.12,
               "bottom": 41.94,
               "date": "2025-11-21",
-              "distancePct": 2.543,
+              "distancePct": 2.618,
               "insideZone": false
             },
             {
@@ -772,7 +772,7 @@
               "top": 43.1,
               "bottom": 42.95,
               "date": "2025-10-17",
-              "distancePct": 5.012,
+              "distancePct": 5.089,
               "insideZone": false
             },
             {
@@ -780,7 +780,7 @@
               "top": 43.94,
               "bottom": 43.77,
               "date": "2023-03-27",
-              "distancePct": 7.017,
+              "distancePct": 7.096,
               "insideZone": false
             },
             {
@@ -788,13 +788,13 @@
               "top": 44.71,
               "bottom": 44.39,
               "date": "2022-08-02",
-              "distancePct": 8.533,
+              "distancePct": 8.613,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 40.9,
+          "lastPrice": 40.87,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BEARISH",
           "internalTrend": "BULLISH",
@@ -808,7 +808,7 @@
             "top": 39.93,
             "bottom": 39.49,
             "date": "2026-09-28",
-            "distancePct": 2.372,
+            "distancePct": 2.3,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -817,7 +817,7 @@
               "top": 39.93,
               "bottom": 39.49,
               "date": "2026-09-28",
-              "distancePct": 2.372,
+              "distancePct": 2.3,
               "insideZone": false
             },
             {
@@ -825,7 +825,7 @@
               "top": 39.55,
               "bottom": 38.6,
               "date": "2023-10-30",
-              "distancePct": 3.301,
+              "distancePct": 3.23,
               "insideZone": false
             }
           ],
@@ -835,7 +835,7 @@
               "top": 43.1,
               "bottom": 42.42,
               "date": "2025-10-13",
-              "distancePct": 3.716,
+              "distancePct": 3.793,
               "insideZone": false
             },
             {
@@ -843,7 +843,7 @@
               "top": 43.1,
               "bottom": 42.42,
               "date": "2025-10-13",
-              "distancePct": 3.716,
+              "distancePct": 3.793,
               "insideZone": false
             },
             {
@@ -851,7 +851,7 @@
               "top": 45.79,
               "bottom": 43.25,
               "date": "2022-07-25",
-              "distancePct": 5.746,
+              "distancePct": 5.823,
               "insideZone": false
             },
             {
@@ -859,7 +859,7 @@
               "top": 43.94,
               "bottom": 43.3,
               "date": "2023-03-27",
-              "distancePct": 5.868,
+              "distancePct": 5.946,
               "insideZone": false
             },
             {
@@ -867,7 +867,7 @@
               "top": 53.32,
               "bottom": 52.73,
               "date": "2020-11-02",
-              "distancePct": 28.924,
+              "distancePct": 29.019,
               "insideZone": false
             }
           ]
@@ -880,7 +880,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 23.56,
+          "lastPrice": 23.6,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BULLISH",
@@ -894,7 +894,7 @@
             "top": 21.29,
             "bottom": 20.89,
             "date": "2026-10-21",
-            "distancePct": 9.635,
+            "distancePct": 9.788,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -903,7 +903,7 @@
               "top": 21.29,
               "bottom": 20.89,
               "date": "2026-10-21",
-              "distancePct": 9.635,
+              "distancePct": 9.788,
               "insideZone": false
             },
             {
@@ -911,7 +911,7 @@
               "top": 20.63,
               "bottom": 20.18,
               "date": "2026-09-28",
-              "distancePct": 12.436,
+              "distancePct": 12.585,
               "insideZone": false
             },
             {
@@ -919,7 +919,7 @@
               "top": 20.13,
               "bottom": 19.74,
               "date": "2026-04-13",
-              "distancePct": 14.559,
+              "distancePct": 14.703,
               "insideZone": false
             },
             {
@@ -927,7 +927,7 @@
               "top": 18.1,
               "bottom": 17.76,
               "date": "2023-10-30",
-              "distancePct": 23.175,
+              "distancePct": 23.305,
               "insideZone": false
             },
             {
@@ -935,7 +935,7 @@
               "top": 15.14,
               "bottom": 14.76,
               "date": "2022-10-03",
-              "distancePct": 35.739,
+              "distancePct": 35.847,
               "insideZone": false
             }
           ],
@@ -945,7 +945,7 @@
               "top": 24.18,
               "bottom": 23.61,
               "date": "2026-08-21",
-              "distancePct": 0.212,
+              "distancePct": 0.042,
               "insideZone": false
             },
             {
@@ -953,7 +953,7 @@
               "top": 26.29,
               "bottom": 25.86,
               "date": "2026-01-09",
-              "distancePct": 9.762,
+              "distancePct": 9.576,
               "insideZone": false
             },
             {
@@ -961,13 +961,13 @@
               "top": 33.42,
               "bottom": 32.8,
               "date": "2025-09-19",
-              "distancePct": 39.219,
+              "distancePct": 38.983,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 23.56,
+          "lastPrice": 23.6,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -981,7 +981,7 @@
             "top": 18.98,
             "bottom": 17.76,
             "date": "2023-10-30",
-            "distancePct": 19.44,
+            "distancePct": 19.576,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -990,7 +990,7 @@
               "top": 18.98,
               "bottom": 17.76,
               "date": "2023-10-30",
-              "distancePct": 19.44,
+              "distancePct": 19.576,
               "insideZone": false
             },
             {
@@ -998,7 +998,7 @@
               "top": 17.16,
               "bottom": 16.5,
               "date": "2023-02-20",
-              "distancePct": 27.165,
+              "distancePct": 27.288,
               "insideZone": false
             },
             {
@@ -1006,7 +1006,7 @@
               "top": 15.88,
               "bottom": 15.26,
               "date": "2023-01-02",
-              "distancePct": 32.598,
+              "distancePct": 32.712,
               "insideZone": false
             },
             {
@@ -1014,7 +1014,7 @@
               "top": 15.35,
               "bottom": 13.7,
               "date": "2022-06-13",
-              "distancePct": 34.847,
+              "distancePct": 34.958,
               "insideZone": false
             }
           ],
@@ -1032,7 +1032,7 @@
               "top": 33.42,
               "bottom": 32.13,
               "date": "2025-09-15",
-              "distancePct": 36.375,
+              "distancePct": 36.144,
               "insideZone": false
             }
           ]
@@ -1045,7 +1045,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 56.27,
+          "lastPrice": 55.97,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -1059,7 +1059,7 @@
             "top": 44.445,
             "bottom": 43.96,
             "date": "2025-12-17",
-            "distancePct": 21.015,
+            "distancePct": 20.591,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -1068,7 +1068,7 @@
               "top": 44.445,
               "bottom": 43.96,
               "date": "2025-12-17",
-              "distancePct": 21.015,
+              "distancePct": 20.591,
               "insideZone": false
             },
             {
@@ -1076,7 +1076,7 @@
               "top": 40.89,
               "bottom": 40.175,
               "date": "2025-11-24",
-              "distancePct": 27.333,
+              "distancePct": 26.943,
               "insideZone": false
             },
             {
@@ -1084,7 +1084,7 @@
               "top": 39.685,
               "bottom": 39.18,
               "date": "2025-07-31",
-              "distancePct": 29.474,
+              "distancePct": 29.096,
               "insideZone": false
             },
             {
@@ -1092,7 +1092,7 @@
               "top": 34.5,
               "bottom": 33.8,
               "date": "2025-04-09",
-              "distancePct": 38.688,
+              "distancePct": 38.36,
               "insideZone": false
             },
             {
@@ -1100,7 +1100,7 @@
               "top": 30.541,
               "bottom": 30.0335,
               "date": "2020-10-30",
-              "distancePct": 45.724,
+              "distancePct": 45.433,
               "insideZone": false
             },
             {
@@ -1108,7 +1108,7 @@
               "top": 19.9451,
               "bottom": 19.6424,
               "date": "2017-06-21",
-              "distancePct": 64.555,
+              "distancePct": 64.365,
               "insideZone": false
             },
             {
@@ -1116,7 +1116,7 @@
               "top": 15.9205,
               "bottom": 15.5287,
               "date": "2016-05-10",
-              "distancePct": 71.707,
+              "distancePct": 71.555,
               "insideZone": false
             },
             {
@@ -1124,7 +1124,7 @@
               "top": 9.5268,
               "bottom": 9.3853,
               "date": "2004-05-03",
-              "distancePct": 83.07,
+              "distancePct": 82.979,
               "insideZone": false
             }
           ],
@@ -1134,7 +1134,7 @@
               "top": 60.48,
               "bottom": 58.78,
               "date": "2026-11-11",
-              "distancePct": 4.461,
+              "distancePct": 5.021,
               "insideZone": false
             },
             {
@@ -1142,13 +1142,13 @@
               "top": 62.92,
               "bottom": 62.06,
               "date": "2026-10-06",
-              "distancePct": 10.29,
+              "distancePct": 10.881,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 56.265,
+          "lastPrice": 55.96,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -1162,7 +1162,7 @@
             "top": 50.32,
             "bottom": 46.59,
             "date": "2026-03-16",
-            "distancePct": 10.566,
+            "distancePct": 10.079,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -1171,7 +1171,7 @@
               "top": 50.32,
               "bottom": 46.59,
               "date": "2026-03-16",
-              "distancePct": 10.566,
+              "distancePct": 10.079,
               "insideZone": false
             },
             {
@@ -1179,7 +1179,7 @@
               "top": 41.14,
               "bottom": 39.3,
               "date": "2025-09-15",
-              "distancePct": 26.882,
+              "distancePct": 26.483,
               "insideZone": false
             },
             {
@@ -1187,7 +1187,7 @@
               "top": 37.7,
               "bottom": 35.52,
               "date": "2025-06-23",
-              "distancePct": 32.996,
+              "distancePct": 32.63,
               "insideZone": false
             },
             {
@@ -1195,7 +1195,7 @@
               "top": 36.88,
               "bottom": 33.25,
               "date": "2025-04-07",
-              "distancePct": 34.453,
+              "distancePct": 34.096,
               "insideZone": false
             },
             {
@@ -1203,7 +1203,7 @@
               "top": 32.6423,
               "bottom": 31.6629,
               "date": "2021-11-01",
-              "distancePct": 41.985,
+              "distancePct": 41.668,
               "insideZone": false
             },
             {
@@ -1211,7 +1211,7 @@
               "top": 32.0547,
               "bottom": 30.0335,
               "date": "2020-10-26",
-              "distancePct": 43.029,
+              "distancePct": 42.719,
               "insideZone": false
             },
             {
@@ -1219,7 +1219,7 @@
               "top": 28.2972,
               "bottom": 25.6081,
               "date": "2020-04-20",
-              "distancePct": 49.707,
+              "distancePct": 49.433,
               "insideZone": false
             },
             {
@@ -1227,7 +1227,7 @@
               "top": 13.7479,
               "bottom": 12.5191,
               "date": "2016-01-18",
-              "distancePct": 75.566,
+              "distancePct": 75.433,
               "insideZone": false
             },
             {
@@ -1235,7 +1235,7 @@
               "top": 7.2054,
               "bottom": 6.8393,
               "date": "2003-05-19",
-              "distancePct": 87.194,
+              "distancePct": 87.124,
               "insideZone": false
             }
           ],
@@ -1245,7 +1245,7 @@
               "top": 68.77,
               "bottom": 66.34,
               "date": "2026-08-24",
-              "distancePct": 17.906,
+              "distancePct": 18.549,
               "insideZone": false
             }
           ]
@@ -1258,7 +1258,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 13.04,
+          "lastPrice": 13.03,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -1272,7 +1272,7 @@
             "top": 12.62,
             "bottom": 12.3,
             "date": "2026-05-20",
-            "distancePct": 3.221,
+            "distancePct": 3.147,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -1281,7 +1281,7 @@
               "top": 12.62,
               "bottom": 12.3,
               "date": "2026-05-20",
-              "distancePct": 3.221,
+              "distancePct": 3.147,
               "insideZone": false
             },
             {
@@ -1289,7 +1289,7 @@
               "top": 11.6,
               "bottom": 11.3,
               "date": "2026-03-23",
-              "distancePct": 11.043,
+              "distancePct": 10.975,
               "insideZone": false
             },
             {
@@ -1297,7 +1297,7 @@
               "top": 11.6,
               "bottom": 11.3,
               "date": "2026-03-23",
-              "distancePct": 11.043,
+              "distancePct": 10.975,
               "insideZone": false
             },
             {
@@ -1305,7 +1305,7 @@
               "top": 10.75,
               "bottom": 10.65,
               "date": "2025-10-13",
-              "distancePct": 17.561,
+              "distancePct": 17.498,
               "insideZone": false
             },
             {
@@ -1313,7 +1313,7 @@
               "top": 10.66,
               "bottom": 10.55,
               "date": "2025-09-03",
-              "distancePct": 18.252,
+              "distancePct": 18.189,
               "insideZone": false
             },
             {
@@ -1321,7 +1321,7 @@
               "top": 7.92,
               "bottom": 7.55,
               "date": "2025-04-09",
-              "distancePct": 39.264,
+              "distancePct": 39.217,
               "insideZone": false
             },
             {
@@ -1329,7 +1329,7 @@
               "top": 7.19,
               "bottom": 7.05,
               "date": "2024-08-06",
-              "distancePct": 44.862,
+              "distancePct": 44.82,
               "insideZone": false
             },
             {
@@ -1337,7 +1337,7 @@
               "top": 5.79,
               "bottom": 5.7,
               "date": "2023-10-26",
-              "distancePct": 55.598,
+              "distancePct": 55.564,
               "insideZone": false
             },
             {
@@ -1345,7 +1345,7 @@
               "top": 5.51,
               "bottom": 5.44,
               "date": "2022-10-12",
-              "distancePct": 57.745,
+              "distancePct": 57.713,
               "insideZone": false
             }
           ],
@@ -1355,13 +1355,13 @@
               "top": 14.6,
               "bottom": 14.45,
               "date": "2026-09-07",
-              "distancePct": 10.813,
+              "distancePct": 10.898,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 13.04,
+          "lastPrice": 13.03,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -1375,7 +1375,7 @@
             "top": 13.0,
             "bottom": 12.45,
             "date": "2026-05-04",
-            "distancePct": 0.307,
+            "distancePct": 0.23,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -1384,7 +1384,7 @@
               "top": 13.0,
               "bottom": 12.45,
               "date": "2026-05-04",
-              "distancePct": 0.307,
+              "distancePct": 0.23,
               "insideZone": false
             },
             {
@@ -1392,7 +1392,7 @@
               "top": 8.47,
               "bottom": 8.15,
               "date": "2025-04-14",
-              "distancePct": 35.046,
+              "distancePct": 34.996,
               "insideZone": false
             },
             {
@@ -1400,7 +1400,7 @@
               "top": 7.59,
               "bottom": 7.27,
               "date": "2024-08-12",
-              "distancePct": 41.794,
+              "distancePct": 41.75,
               "insideZone": false
             },
             {
@@ -1408,7 +1408,7 @@
               "top": 6.48,
               "bottom": 6.33,
               "date": "2024-01-15",
-              "distancePct": 50.307,
+              "distancePct": 50.269,
               "insideZone": false
             },
             {
@@ -1416,7 +1416,7 @@
               "top": 5.7,
               "bottom": 5.44,
               "date": "2022-10-10",
-              "distancePct": 56.288,
+              "distancePct": 56.255,
               "insideZone": false
             },
             {
@@ -1424,7 +1424,7 @@
               "top": 4.76,
               "bottom": 3.79,
               "date": "2020-03-23",
-              "distancePct": 63.497,
+              "distancePct": 63.469,
               "insideZone": false
             }
           ],
@@ -1434,7 +1434,7 @@
               "top": 14.6,
               "bottom": 14.15,
               "date": "2026-09-07",
-              "distancePct": 8.512,
+              "distancePct": 8.596,
               "insideZone": false
             }
           ]
@@ -1447,7 +1447,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 22.91,
+          "lastPrice": 22.84,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -1461,7 +1461,7 @@
             "top": 22.12,
             "bottom": 21.71,
             "date": "2026-11-23",
-            "distancePct": 3.448,
+            "distancePct": 3.152,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -1470,7 +1470,7 @@
               "top": 22.12,
               "bottom": 21.71,
               "date": "2026-11-23",
-              "distancePct": 3.448,
+              "distancePct": 3.152,
               "insideZone": false
             },
             {
@@ -1478,7 +1478,7 @@
               "top": 21.2,
               "bottom": 20.95,
               "date": "2026-10-29",
-              "distancePct": 7.464,
+              "distancePct": 7.18,
               "insideZone": false
             },
             {
@@ -1486,7 +1486,7 @@
               "top": 19.16,
               "bottom": 18.76,
               "date": "2026-10-08",
-              "distancePct": 16.368,
+              "distancePct": 16.112,
               "insideZone": false
             },
             {
@@ -1494,7 +1494,7 @@
               "top": 18.66,
               "bottom": 18.28,
               "date": "2026-09-22",
-              "distancePct": 18.551,
+              "distancePct": 18.301,
               "insideZone": false
             },
             {
@@ -1502,7 +1502,7 @@
               "top": 18.55,
               "bottom": 18.14,
               "date": "2026-09-10",
-              "distancePct": 19.031,
+              "distancePct": 18.783,
               "insideZone": false
             },
             {
@@ -1510,7 +1510,7 @@
               "top": 14.04,
               "bottom": 13.82,
               "date": "2024-07-08",
-              "distancePct": 38.717,
+              "distancePct": 38.529,
               "insideZone": false
             },
             {
@@ -1518,7 +1518,7 @@
               "top": 13.12,
               "bottom": 12.7,
               "date": "2023-11-22",
-              "distancePct": 42.732,
+              "distancePct": 42.557,
               "insideZone": false
             },
             {
@@ -1526,7 +1526,7 @@
               "top": 11.21,
               "bottom": 10.88,
               "date": "2022-10-21",
-              "distancePct": 51.069,
+              "distancePct": 50.919,
               "insideZone": false
             },
             {
@@ -1534,7 +1534,7 @@
               "top": 10.5,
               "bottom": 10.16,
               "date": "2022-06-14",
-              "distancePct": 54.168,
+              "distancePct": 54.028,
               "insideZone": false
             }
           ],
@@ -1550,7 +1550,7 @@
           ]
         },
         "1wk": {
-          "lastPrice": 22.91,
+          "lastPrice": 22.84,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -1564,7 +1564,7 @@
             "top": 19.45,
             "bottom": 18.14,
             "date": "2026-09-07",
-            "distancePct": 15.103,
+            "distancePct": 14.842,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -1573,7 +1573,7 @@
               "top": 19.45,
               "bottom": 18.14,
               "date": "2026-09-07",
-              "distancePct": 15.103,
+              "distancePct": 14.842,
               "insideZone": false
             },
             {
@@ -1581,7 +1581,7 @@
               "top": 14.49,
               "bottom": 13.82,
               "date": "2024-07-08",
-              "distancePct": 36.753,
+              "distancePct": 36.559,
               "insideZone": false
             },
             {
@@ -1589,7 +1589,7 @@
               "top": 13.25,
               "bottom": 12.7,
               "date": "2023-11-20",
-              "distancePct": 42.165,
+              "distancePct": 41.988,
               "insideZone": false
             },
             {
@@ -1597,7 +1597,7 @@
               "top": 11.79,
               "bottom": 11.39,
               "date": "2023-01-09",
-              "distancePct": 48.538,
+              "distancePct": 48.38,
               "insideZone": false
             },
             {
@@ -1605,7 +1605,7 @@
               "top": 9.82,
               "bottom": 9.26,
               "date": "2022-01-31",
-              "distancePct": 57.137,
+              "distancePct": 57.005,
               "insideZone": false
             },
             {
@@ -1613,7 +1613,7 @@
               "top": 5.9695,
               "bottom": 5.2448,
               "date": "2011-08-08",
-              "distancePct": 73.944,
+              "distancePct": 73.864,
               "insideZone": false
             },
             {
@@ -1621,7 +1621,7 @@
               "top": 3.8136,
               "bottom": 3.5328,
               "date": "2003-02-17",
-              "distancePct": 83.354,
+              "distancePct": 83.303,
               "insideZone": false
             },
             {
@@ -1629,7 +1629,7 @@
               "top": 2.5816,
               "bottom": 2.5816,
               "date": "1995-02-06",
-              "distancePct": 88.731,
+              "distancePct": 88.697,
               "insideZone": false
             }
           ],
@@ -1639,7 +1639,7 @@
               "top": 26.9,
               "bottom": 25.76,
               "date": "2025-08-25",
-              "distancePct": 12.44,
+              "distancePct": 12.785,
               "insideZone": false
             }
           ]
@@ -1652,7 +1652,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 15.49,
+          "lastPrice": 15.35,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -1666,7 +1666,7 @@
             "top": 12.65,
             "bottom": 12.57,
             "date": "2026-07-24",
-            "distancePct": 18.334,
+            "distancePct": 17.59,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -1675,7 +1675,7 @@
               "top": 12.65,
               "bottom": 12.57,
               "date": "2026-07-24",
-              "distancePct": 18.334,
+              "distancePct": 17.59,
               "insideZone": false
             },
             {
@@ -1683,7 +1683,7 @@
               "top": 11.88,
               "bottom": 11.71,
               "date": "2026-05-14",
-              "distancePct": 23.305,
+              "distancePct": 22.606,
               "insideZone": false
             },
             {
@@ -1691,7 +1691,7 @@
               "top": 10.73,
               "bottom": 10.65,
               "date": "2026-04-24",
-              "distancePct": 30.73,
+              "distancePct": 30.098,
               "insideZone": false
             },
             {
@@ -1699,7 +1699,7 @@
               "top": 9.68,
               "bottom": 9.62,
               "date": "2026-04-13",
-              "distancePct": 37.508,
+              "distancePct": 36.938,
               "insideZone": false
             },
             {
@@ -1707,7 +1707,7 @@
               "top": 9.45,
               "bottom": 9.39,
               "date": "2023-05-04",
-              "distancePct": 38.993,
+              "distancePct": 38.436,
               "insideZone": false
             }
           ],
@@ -1717,7 +1717,7 @@
               "top": 15.71,
               "bottom": 15.63,
               "date": "2026-11-16",
-              "distancePct": 0.904,
+              "distancePct": 1.824,
               "insideZone": false
             },
             {
@@ -1725,7 +1725,7 @@
               "top": 17.02,
               "bottom": 16.88,
               "date": "2026-10-27",
-              "distancePct": 8.974,
+              "distancePct": 9.967,
               "insideZone": false
             },
             {
@@ -1733,13 +1733,13 @@
               "top": 17.39,
               "bottom": 17.26,
               "date": "2021-11-05",
-              "distancePct": 11.427,
+              "distancePct": 12.443,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 15.49,
+          "lastPrice": 15.35,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -1753,7 +1753,7 @@
             "top": 12.24,
             "bottom": 11.81,
             "date": "2026-06-22",
-            "distancePct": 20.981,
+            "distancePct": 20.261,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -1762,7 +1762,7 @@
               "top": 12.24,
               "bottom": 11.81,
               "date": "2026-06-22",
-              "distancePct": 20.981,
+              "distancePct": 20.261,
               "insideZone": false
             },
             {
@@ -1770,7 +1770,7 @@
               "top": 10.7,
               "bottom": 9.62,
               "date": "2026-04-13",
-              "distancePct": 30.923,
+              "distancePct": 30.293,
               "insideZone": false
             },
             {
@@ -1778,7 +1778,7 @@
               "top": 9.92,
               "bottom": 9.39,
               "date": "2023-05-01",
-              "distancePct": 35.959,
+              "distancePct": 35.375,
               "insideZone": false
             },
             {
@@ -1786,7 +1786,7 @@
               "top": 9.24,
               "bottom": 8.96,
               "date": "2022-12-26",
-              "distancePct": 40.349,
+              "distancePct": 39.805,
               "insideZone": false
             }
           ],
@@ -1796,7 +1796,7 @@
               "top": 16.88,
               "bottom": 16.03,
               "date": "2026-10-12",
-              "distancePct": 3.486,
+              "distancePct": 4.43,
               "insideZone": false
             },
             {
@@ -1804,7 +1804,7 @@
               "top": 17.39,
               "bottom": 16.71,
               "date": "2021-11-01",
-              "distancePct": 7.876,
+              "distancePct": 8.86,
               "insideZone": false
             }
           ]
@@ -1998,7 +1998,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 5.45,
+          "lastPrice": 5.44,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -2012,7 +2012,7 @@
             "top": 4.96,
             "bottom": 4.64,
             "date": "2025-04-11",
-            "distancePct": 8.991,
+            "distancePct": 8.824,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -2021,7 +2021,7 @@
               "top": 4.96,
               "bottom": 4.64,
               "date": "2025-04-11",
-              "distancePct": 8.991,
+              "distancePct": 8.824,
               "insideZone": false
             },
             {
@@ -2029,7 +2029,7 @@
               "top": 4.51,
               "bottom": 4.32,
               "date": "2025-04-07",
-              "distancePct": 17.248,
+              "distancePct": 17.096,
               "insideZone": false
             },
             {
@@ -2037,7 +2037,7 @@
               "top": 4.2,
               "bottom": 4.15,
               "date": "2024-09-09",
-              "distancePct": 22.936,
+              "distancePct": 22.794,
               "insideZone": false
             },
             {
@@ -2045,7 +2045,7 @@
               "top": 3.51,
               "bottom": 3.47,
               "date": "2024-02-06",
-              "distancePct": 35.596,
+              "distancePct": 35.478,
               "insideZone": false
             },
             {
@@ -2053,7 +2053,7 @@
               "top": 2.58,
               "bottom": 2.55,
               "date": "2023-10-19",
-              "distancePct": 52.661,
+              "distancePct": 52.574,
               "insideZone": false
             },
             {
@@ -2061,7 +2061,7 @@
               "top": 1.37,
               "bottom": 1.36,
               "date": "2022-12-29",
-              "distancePct": 74.862,
+              "distancePct": 74.816,
               "insideZone": false
             }
           ],
@@ -2071,7 +2071,7 @@
               "top": 6.25,
               "bottom": 6.15,
               "date": "2026-11-12",
-              "distancePct": 12.844,
+              "distancePct": 13.051,
               "insideZone": false
             },
             {
@@ -2079,7 +2079,7 @@
               "top": 9.12,
               "bottom": 8.91,
               "date": "2026-09-23",
-              "distancePct": 63.486,
+              "distancePct": 63.787,
               "insideZone": false
             },
             {
@@ -2087,7 +2087,7 @@
               "top": 9.12,
               "bottom": 8.91,
               "date": "2026-09-23",
-              "distancePct": 63.486,
+              "distancePct": 63.787,
               "insideZone": false
             },
             {
@@ -2095,13 +2095,13 @@
               "top": 10.52,
               "bottom": 10.3,
               "date": "2025-10-27",
-              "distancePct": 88.991,
+              "distancePct": 89.338,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 5.45,
+          "lastPrice": 5.44,
           "lastBarDate": "2026-11-30",
           "swingTrend": null,
           "internalTrend": "BEARISH",
@@ -2115,7 +2115,7 @@
             "top": 4.5,
             "bottom": 4.15,
             "date": "2024-09-09",
-            "distancePct": 17.431,
+            "distancePct": 17.279,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -2124,7 +2124,7 @@
               "top": 4.5,
               "bottom": 4.15,
               "date": "2024-09-09",
-              "distancePct": 17.431,
+              "distancePct": 17.279,
               "insideZone": false
             },
             {
@@ -2132,7 +2132,7 @@
               "top": 3.48,
               "bottom": 3.34,
               "date": "2024-01-22",
-              "distancePct": 36.147,
+              "distancePct": 36.029,
               "insideZone": false
             },
             {
@@ -2140,7 +2140,7 @@
               "top": 2.69,
               "bottom": 2.55,
               "date": "2023-10-16",
-              "distancePct": 50.642,
+              "distancePct": 50.551,
               "insideZone": false
             }
           ],
@@ -2150,7 +2150,7 @@
               "top": 9.12,
               "bottom": 8.54,
               "date": "2026-09-21",
-              "distancePct": 56.697,
+              "distancePct": 56.985,
               "insideZone": false
             },
             {
@@ -2158,7 +2158,7 @@
               "top": 10.81,
               "bottom": 9.91,
               "date": "2025-10-13",
-              "distancePct": 81.835,
+              "distancePct": 82.169,
               "insideZone": false
             }
           ]
@@ -2171,7 +2171,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 207.69,
+          "lastPrice": 207.79,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -2185,7 +2185,7 @@
             "top": 199.9,
             "bottom": 192.82,
             "date": "2026-11-23",
-            "distancePct": 3.751,
+            "distancePct": 3.797,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -2194,7 +2194,7 @@
               "top": 199.9,
               "bottom": 192.82,
               "date": "2026-11-23",
-              "distancePct": 3.751,
+              "distancePct": 3.797,
               "insideZone": false
             },
             {
@@ -2202,7 +2202,7 @@
               "top": 179.98,
               "bottom": 174.67,
               "date": "2026-10-02",
-              "distancePct": 13.342,
+              "distancePct": 13.384,
               "insideZone": false
             },
             {
@@ -2210,7 +2210,7 @@
               "top": 169.36,
               "bottom": 165.79,
               "date": "2026-09-11",
-              "distancePct": 18.455,
+              "distancePct": 18.495,
               "insideZone": false
             },
             {
@@ -2218,7 +2218,7 @@
               "top": 116.5,
               "bottom": 112.4,
               "date": "2026-06-29",
-              "distancePct": 43.907,
+              "distancePct": 43.934,
               "insideZone": false
             },
             {
@@ -2226,7 +2226,7 @@
               "top": 115.75,
               "bottom": 113.75,
               "date": "2026-07-24",
-              "distancePct": 44.268,
+              "distancePct": 44.295,
               "insideZone": false
             },
             {
@@ -2234,7 +2234,7 @@
               "top": 92.27,
               "bottom": 90.0,
               "date": "2026-06-03",
-              "distancePct": 55.573,
+              "distancePct": 55.595,
               "insideZone": false
             },
             {
@@ -2242,7 +2242,7 @@
               "top": 89.39,
               "bottom": 87.68,
               "date": "2015-09-29",
-              "distancePct": 56.96,
+              "distancePct": 56.981,
               "insideZone": false
             }
           ],
@@ -2252,7 +2252,7 @@
               "top": 275.79,
               "bottom": 271.11,
               "date": "2025-07-30",
-              "distancePct": 30.536,
+              "distancePct": 30.473,
               "insideZone": false
             },
             {
@@ -2260,7 +2260,7 @@
               "top": 313.55,
               "bottom": 310.06,
               "date": "2024-07-24",
-              "distancePct": 49.29,
+              "distancePct": 49.218,
               "insideZone": false
             },
             {
@@ -2268,13 +2268,13 @@
               "top": 320.42,
               "bottom": 317.51,
               "date": "2020-11-24",
-              "distancePct": 52.877,
+              "distancePct": 52.803,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 207.69,
+          "lastPrice": 207.79,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BEARISH",
           "internalTrend": "BULLISH",
@@ -2288,7 +2288,7 @@
             "top": 98.79,
             "bottom": 90.0,
             "date": "2026-06-01",
-            "distancePct": 52.434,
+            "distancePct": 52.457,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -2297,7 +2297,7 @@
               "top": 98.79,
               "bottom": 90.0,
               "date": "2026-06-01",
-              "distancePct": 52.434,
+              "distancePct": 52.457,
               "insideZone": false
             },
             {
@@ -2305,7 +2305,7 @@
               "top": 27.09,
               "bottom": 26.12,
               "date": "2011-09-12",
-              "distancePct": 86.957,
+              "distancePct": 86.963,
               "insideZone": false
             },
             {
@@ -2313,7 +2313,7 @@
               "top": 4.0733,
               "bottom": 3.8567,
               "date": "2003-05-26",
-              "distancePct": 98.039,
+              "distancePct": 98.04,
               "insideZone": false
             }
           ],
@@ -2323,7 +2323,7 @@
               "top": 275.79,
               "bottom": 263.18,
               "date": "2025-07-28",
-              "distancePct": 26.718,
+              "distancePct": 26.657,
               "insideZone": false
             },
             {
@@ -2331,7 +2331,7 @@
               "top": 290.315,
               "bottom": 282.84,
               "date": "2025-01-06",
-              "distancePct": 36.184,
+              "distancePct": 36.118,
               "insideZone": false
             },
             {
@@ -2339,7 +2339,7 @@
               "top": 314.21,
               "bottom": 302.38,
               "date": "2023-02-06",
-              "distancePct": 45.592,
+              "distancePct": 45.522,
               "insideZone": false
             },
             {
@@ -2347,7 +2347,7 @@
               "top": 311.38,
               "bottom": 304.34,
               "date": "2024-08-19",
-              "distancePct": 46.536,
+              "distancePct": 46.465,
               "insideZone": false
             },
             {
@@ -2355,7 +2355,7 @@
               "top": 313.55,
               "bottom": 305.54,
               "date": "2024-07-22",
-              "distancePct": 47.113,
+              "distancePct": 47.043,
               "insideZone": false
             },
             {
@@ -2363,7 +2363,7 @@
               "top": 319.78,
               "bottom": 311.12,
               "date": "2021-11-22",
-              "distancePct": 49.8,
+              "distancePct": 49.728,
               "insideZone": false
             }
           ]
@@ -2564,7 +2564,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 12.24,
+          "lastPrice": 12.16,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -2578,7 +2578,7 @@
             "top": 10.95,
             "bottom": 10.205,
             "date": "2026-06-11",
-            "distancePct": 10.539,
+            "distancePct": 9.951,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -2587,7 +2587,7 @@
               "top": 10.95,
               "bottom": 10.205,
               "date": "2026-06-11",
-              "distancePct": 10.539,
+              "distancePct": 9.951,
               "insideZone": false
             },
             {
@@ -2595,7 +2595,7 @@
               "top": 9.27,
               "bottom": 9.11,
               "date": "2025-09-18",
-              "distancePct": 24.265,
+              "distancePct": 23.766,
               "insideZone": false
             },
             {
@@ -2603,7 +2603,7 @@
               "top": 7.11,
               "bottom": 6.96,
               "date": "2025-07-31",
-              "distancePct": 41.912,
+              "distancePct": 41.53,
               "insideZone": false
             },
             {
@@ -2611,7 +2611,7 @@
               "top": 4.62,
               "bottom": 4.47,
               "date": "2024-11-14",
-              "distancePct": 62.255,
+              "distancePct": 62.007,
               "insideZone": false
             },
             {
@@ -2619,7 +2619,7 @@
               "top": 3.45,
               "bottom": 3.3,
               "date": "2024-06-27",
-              "distancePct": 71.814,
+              "distancePct": 71.628,
               "insideZone": false
             },
             {
@@ -2627,7 +2627,7 @@
               "top": 2.69,
               "bottom": 2.555,
               "date": "2023-03-17",
-              "distancePct": 78.023,
+              "distancePct": 77.878,
               "insideZone": false
             },
             {
@@ -2635,7 +2635,7 @@
               "top": 1.4969,
               "bottom": 1.4351,
               "date": "2016-03-24",
-              "distancePct": 87.77,
+              "distancePct": 87.69,
               "insideZone": false
             }
           ],
@@ -2645,7 +2645,7 @@
               "top": 14.14,
               "bottom": 13.26,
               "date": "2026-11-11",
-              "distancePct": 8.333,
+              "distancePct": 9.046,
               "insideZone": false
             },
             {
@@ -2653,7 +2653,7 @@
               "top": 14.19,
               "bottom": 13.91,
               "date": "2026-09-23",
-              "distancePct": 13.644,
+              "distancePct": 14.391,
               "insideZone": false
             },
             {
@@ -2661,13 +2661,13 @@
               "top": 17.28,
               "bottom": 16.67,
               "date": "2026-03-03",
-              "distancePct": 36.193,
+              "distancePct": 37.089,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 12.24,
+          "lastPrice": 12.16,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -2681,7 +2681,7 @@
             "top": 10.97,
             "bottom": 10.06,
             "date": "2025-10-27",
-            "distancePct": 10.376,
+            "distancePct": 9.786,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -2690,7 +2690,7 @@
               "top": 10.97,
               "bottom": 10.06,
               "date": "2025-10-27",
-              "distancePct": 10.376,
+              "distancePct": 9.786,
               "insideZone": false
             },
             {
@@ -2698,7 +2698,7 @@
               "top": 7.41,
               "bottom": 6.96,
               "date": "2025-07-28",
-              "distancePct": 39.461,
+              "distancePct": 39.063,
               "insideZone": false
             },
             {
@@ -2706,7 +2706,7 @@
               "top": 4.91,
               "bottom": 4.47,
               "date": "2024-11-11",
-              "distancePct": 59.886,
+              "distancePct": 59.622,
               "insideZone": false
             },
             {
@@ -2714,7 +2714,7 @@
               "top": 3.64,
               "bottom": 3.3,
               "date": "2024-06-24",
-              "distancePct": 70.261,
+              "distancePct": 70.066,
               "insideZone": false
             },
             {
@@ -2722,7 +2722,7 @@
               "top": 2.92,
               "bottom": 2.555,
               "date": "2023-03-13",
-              "distancePct": 76.144,
+              "distancePct": 75.987,
               "insideZone": false
             },
             {
@@ -2730,7 +2730,7 @@
               "top": 2.04,
               "bottom": 1.8,
               "date": "2022-10-17",
-              "distancePct": 83.333,
+              "distancePct": 83.224,
               "insideZone": false
             },
             {
@@ -2738,7 +2738,7 @@
               "top": 1.8875,
               "bottom": 1.61,
               "date": "2016-12-12",
-              "distancePct": 84.579,
+              "distancePct": 84.478,
               "insideZone": false
             }
           ],
@@ -2752,7 +2752,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 19.85,
+          "lastPrice": 19.9,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -2763,19 +2763,27 @@
           },
           "nearestBullishOrderBlock": {
             "kind": "internal",
-            "top": 18.13,
-            "bottom": 17.97,
-            "date": "2026-10-05",
-            "distancePct": 8.665,
+            "top": 19.27,
+            "bottom": 19.11,
+            "date": "2026-11-23",
+            "distancePct": 3.166,
             "insideZone": false
           },
           "bullishOrderBlocks": [
             {
               "kind": "internal",
+              "top": 19.27,
+              "bottom": 19.11,
+              "date": "2026-11-23",
+              "distancePct": 3.166,
+              "insideZone": false
+            },
+            {
+              "kind": "internal",
               "top": 18.13,
               "bottom": 17.97,
               "date": "2026-10-05",
-              "distancePct": 8.665,
+              "distancePct": 8.894,
               "insideZone": false
             },
             {
@@ -2783,7 +2791,7 @@
               "top": 18.13,
               "bottom": 17.97,
               "date": "2026-10-05",
-              "distancePct": 8.665,
+              "distancePct": 8.894,
               "insideZone": false
             },
             {
@@ -2791,7 +2799,7 @@
               "top": 17.99,
               "bottom": 17.81,
               "date": "2026-05-28",
-              "distancePct": 9.37,
+              "distancePct": 9.598,
               "insideZone": false
             },
             {
@@ -2799,7 +2807,7 @@
               "top": 17.85,
               "bottom": 17.54,
               "date": "2026-03-23",
-              "distancePct": 10.076,
+              "distancePct": 10.302,
               "insideZone": false
             },
             {
@@ -2807,7 +2815,7 @@
               "top": 16.47,
               "bottom": 16.25,
               "date": "2023-10-30",
-              "distancePct": 17.028,
+              "distancePct": 17.236,
               "insideZone": false
             },
             {
@@ -2815,7 +2823,7 @@
               "top": 16.28,
               "bottom": 16.04,
               "date": "2022-10-03",
-              "distancePct": 17.985,
+              "distancePct": 18.191,
               "insideZone": false
             }
           ],
@@ -2825,15 +2833,7 @@
               "top": 20.42,
               "bottom": 20.29,
               "date": "2026-01-13",
-              "distancePct": 2.217,
-              "insideZone": false
-            },
-            {
-              "kind": "internal",
-              "top": 20.65,
-              "bottom": 20.49,
-              "date": "2025-12-23",
-              "distancePct": 3.224,
+              "distancePct": 1.96,
               "insideZone": false
             },
             {
@@ -2841,13 +2841,13 @@
               "top": 22.91,
               "bottom": 22.68,
               "date": "2025-08-21",
-              "distancePct": 14.257,
+              "distancePct": 13.97,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 19.85,
+          "lastPrice": 19.9,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -2861,7 +2861,7 @@
             "top": 18.39,
             "bottom": 17.97,
             "date": "2026-10-05",
-            "distancePct": 7.355,
+            "distancePct": 7.588,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -2870,7 +2870,7 @@
               "top": 18.39,
               "bottom": 17.97,
               "date": "2026-10-05",
-              "distancePct": 7.355,
+              "distancePct": 7.588,
               "insideZone": false
             },
             {
@@ -2878,7 +2878,7 @@
               "top": 18.18,
               "bottom": 17.77,
               "date": "2026-05-18",
-              "distancePct": 8.413,
+              "distancePct": 8.643,
               "insideZone": false
             },
             {
@@ -2886,7 +2886,7 @@
               "top": 17.12,
               "bottom": 16.25,
               "date": "2023-10-30",
-              "distancePct": 13.753,
+              "distancePct": 13.97,
               "insideZone": false
             },
             {
@@ -2894,7 +2894,7 @@
               "top": 17.07,
               "bottom": 16.04,
               "date": "2022-10-03",
-              "distancePct": 14.005,
+              "distancePct": 14.221,
               "insideZone": false
             },
             {
@@ -2902,7 +2902,7 @@
               "top": 15.34,
               "bottom": 13.06,
               "date": "2020-03-23",
-              "distancePct": 22.72,
+              "distancePct": 22.915,
               "insideZone": false
             }
           ],
@@ -2912,7 +2912,7 @@
               "top": 22.91,
               "bottom": 22.5,
               "date": "2025-08-18",
-              "distancePct": 13.35,
+              "distancePct": 13.065,
               "insideZone": false
             }
           ]
@@ -2925,7 +2925,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 8.92,
+          "lastPrice": 8.93,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -2939,7 +2939,7 @@
             "top": 8.34,
             "bottom": 8.28,
             "date": "2026-08-06",
-            "distancePct": 6.502,
+            "distancePct": 6.607,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -2948,7 +2948,7 @@
               "top": 8.34,
               "bottom": 8.28,
               "date": "2026-08-06",
-              "distancePct": 6.502,
+              "distancePct": 6.607,
               "insideZone": false
             },
             {
@@ -2956,7 +2956,7 @@
               "top": 7.75,
               "bottom": 7.65,
               "date": "2026-07-02",
-              "distancePct": 13.117,
+              "distancePct": 13.214,
               "insideZone": false
             },
             {
@@ -2964,7 +2964,7 @@
               "top": 6.69,
               "bottom": 6.63,
               "date": "2026-01-08",
-              "distancePct": 25.0,
+              "distancePct": 25.084,
               "insideZone": false
             },
             {
@@ -2972,7 +2972,7 @@
               "top": 6.46,
               "bottom": 6.35,
               "date": "2025-10-17",
-              "distancePct": 27.578,
+              "distancePct": 27.66,
               "insideZone": false
             },
             {
@@ -2980,7 +2980,7 @@
               "top": 6.33,
               "bottom": 6.28,
               "date": "2025-08-20",
-              "distancePct": 29.036,
+              "distancePct": 29.115,
               "insideZone": false
             },
             {
@@ -2988,7 +2988,7 @@
               "top": 6.29,
               "bottom": 6.16,
               "date": "2025-06-26",
-              "distancePct": 29.484,
+              "distancePct": 29.563,
               "insideZone": false
             },
             {
@@ -2996,7 +2996,7 @@
               "top": 4.56,
               "bottom": 4.47,
               "date": "2021-12-21",
-              "distancePct": 48.879,
+              "distancePct": 48.936,
               "insideZone": false
             },
             {
@@ -3004,7 +3004,7 @@
               "top": 4.05,
               "bottom": 3.99,
               "date": "2021-07-20",
-              "distancePct": 54.596,
+              "distancePct": 54.647,
               "insideZone": false
             },
             {
@@ -3012,7 +3012,7 @@
               "top": 2.87,
               "bottom": 2.81,
               "date": "2020-10-29",
-              "distancePct": 67.825,
+              "distancePct": 67.861,
               "insideZone": false
             }
           ],
@@ -3022,13 +3022,13 @@
               "top": 9.22,
               "bottom": 9.15,
               "date": "2026-11-16",
-              "distancePct": 2.578,
+              "distancePct": 2.464,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 8.92,
+          "lastPrice": 8.93,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -3042,7 +3042,7 @@
             "top": 8.13,
             "bottom": 7.65,
             "date": "2026-06-29",
-            "distancePct": 8.857,
+            "distancePct": 8.959,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3051,7 +3051,7 @@
               "top": 8.13,
               "bottom": 7.65,
               "date": "2026-06-29",
-              "distancePct": 8.857,
+              "distancePct": 8.959,
               "insideZone": false
             },
             {
@@ -3059,7 +3059,7 @@
               "top": 6.54,
               "bottom": 6.35,
               "date": "2025-10-13",
-              "distancePct": 26.682,
+              "distancePct": 26.764,
               "insideZone": false
             },
             {
@@ -3067,7 +3067,7 @@
               "top": 5.82,
               "bottom": 5.62,
               "date": "2025-04-14",
-              "distancePct": 34.753,
+              "distancePct": 34.826,
               "insideZone": false
             },
             {
@@ -3075,7 +3075,7 @@
               "top": 5.52,
               "bottom": 5.23,
               "date": "2022-07-11",
-              "distancePct": 38.117,
+              "distancePct": 38.186,
               "insideZone": false
             },
             {
@@ -3083,7 +3083,7 @@
               "top": 4.71,
               "bottom": 4.47,
               "date": "2021-12-20",
-              "distancePct": 47.197,
+              "distancePct": 47.256,
               "insideZone": false
             },
             {
@@ -3091,7 +3091,7 @@
               "top": 4.21,
               "bottom": 3.99,
               "date": "2021-07-19",
-              "distancePct": 52.803,
+              "distancePct": 52.856,
               "insideZone": false
             },
             {
@@ -3099,7 +3099,7 @@
               "top": 3.03,
               "bottom": 2.81,
               "date": "2020-10-26",
-              "distancePct": 66.031,
+              "distancePct": 66.069,
               "insideZone": false
             }
           ],
@@ -3113,7 +3113,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 101.56,
+          "lastPrice": 100.82,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -3127,7 +3127,7 @@
             "top": 54.96,
             "bottom": 54.06,
             "date": "2024-12-20",
-            "distancePct": 45.884,
+            "distancePct": 45.487,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3136,7 +3136,7 @@
               "top": 54.96,
               "bottom": 54.06,
               "date": "2024-12-20",
-              "distancePct": 45.884,
+              "distancePct": 45.487,
               "insideZone": false
             },
             {
@@ -3144,7 +3144,7 @@
               "top": 40.4,
               "bottom": 40.05,
               "date": "2024-02-28",
-              "distancePct": 60.221,
+              "distancePct": 59.929,
               "insideZone": false
             },
             {
@@ -3152,7 +3152,7 @@
               "top": 28.97,
               "bottom": 28.81,
               "date": "2019-05-03",
-              "distancePct": 71.475,
+              "distancePct": 71.266,
               "insideZone": false
             },
             {
@@ -3160,7 +3160,7 @@
               "top": 24.84,
               "bottom": 24.65,
               "date": "2018-09-12",
-              "distancePct": 75.542,
+              "distancePct": 75.362,
               "insideZone": false
             }
           ],
@@ -3170,7 +3170,7 @@
               "top": 114.29,
               "bottom": 113.15,
               "date": "2026-11-10",
-              "distancePct": 11.412,
+              "distancePct": 12.23,
               "insideZone": false
             },
             {
@@ -3178,7 +3178,7 @@
               "top": 118.96,
               "bottom": 117.27,
               "date": "2026-09-23",
-              "distancePct": 15.469,
+              "distancePct": 16.316,
               "insideZone": false
             },
             {
@@ -3186,7 +3186,7 @@
               "top": 127.67,
               "bottom": 125.89,
               "date": "2026-06-18",
-              "distancePct": 23.956,
+              "distancePct": 24.866,
               "insideZone": false
             },
             {
@@ -3194,7 +3194,7 @@
               "top": 127.75,
               "bottom": 126.18,
               "date": "2026-06-01",
-              "distancePct": 24.242,
+              "distancePct": 25.154,
               "insideZone": false
             },
             {
@@ -3202,7 +3202,7 @@
               "top": 139.4,
               "bottom": 137.35,
               "date": "2026-05-12",
-              "distancePct": 35.24,
+              "distancePct": 36.233,
               "insideZone": false
             },
             {
@@ -3210,13 +3210,13 @@
               "top": 145.78,
               "bottom": 143.0,
               "date": "2026-04-08",
-              "distancePct": 40.803,
+              "distancePct": 41.837,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 101.56,
+          "lastPrice": 100.82,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -3230,7 +3230,7 @@
             "top": 81.9,
             "bottom": 77.5,
             "date": "2025-07-07",
-            "distancePct": 19.358,
+            "distancePct": 18.766,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3239,7 +3239,7 @@
               "top": 81.9,
               "bottom": 77.5,
               "date": "2025-07-07",
-              "distancePct": 19.358,
+              "distancePct": 18.766,
               "insideZone": false
             },
             {
@@ -3247,7 +3247,7 @@
               "top": 78.01,
               "bottom": 74.35,
               "date": "2025-04-28",
-              "distancePct": 23.188,
+              "distancePct": 22.624,
               "insideZone": false
             },
             {
@@ -3255,7 +3255,7 @@
               "top": 57.88,
               "bottom": 54.06,
               "date": "2024-12-16",
-              "distancePct": 43.009,
+              "distancePct": 42.591,
               "insideZone": false
             },
             {
@@ -3263,7 +3263,7 @@
               "top": 54.61,
               "bottom": 50.44,
               "date": "2024-06-10",
-              "distancePct": 46.229,
+              "distancePct": 45.834,
               "insideZone": false
             },
             {
@@ -3271,7 +3271,7 @@
               "top": 36.73,
               "bottom": 33.72,
               "date": "2022-09-26",
-              "distancePct": 63.834,
+              "distancePct": 63.569,
               "insideZone": false
             },
             {
@@ -3279,7 +3279,7 @@
               "top": 25.33,
               "bottom": 24.65,
               "date": "2018-09-10",
-              "distancePct": 75.059,
+              "distancePct": 74.876,
               "insideZone": false
             }
           ],
@@ -3289,7 +3289,7 @@
               "top": 145.69,
               "bottom": 138.45,
               "date": "2026-04-13",
-              "distancePct": 36.323,
+              "distancePct": 37.324,
               "insideZone": false
             }
           ]
@@ -3302,7 +3302,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 19.43,
+          "lastPrice": 19.33,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -3316,7 +3316,7 @@
             "top": 18.08,
             "bottom": 17.68,
             "date": "2026-11-23",
-            "distancePct": 6.948,
+            "distancePct": 6.467,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3325,7 +3325,7 @@
               "top": 18.08,
               "bottom": 17.68,
               "date": "2026-11-23",
-              "distancePct": 6.948,
+              "distancePct": 6.467,
               "insideZone": false
             },
             {
@@ -3333,7 +3333,7 @@
               "top": 16.64,
               "bottom": 16.57,
               "date": "2026-09-09",
-              "distancePct": 14.359,
+              "distancePct": 13.916,
               "insideZone": false
             },
             {
@@ -3341,7 +3341,7 @@
               "top": 16.09,
               "bottom": 15.94,
               "date": "2026-07-24",
-              "distancePct": 17.19,
+              "distancePct": 16.762,
               "insideZone": false
             },
             {
@@ -3349,7 +3349,7 @@
               "top": 15.89,
               "bottom": 15.64,
               "date": "2026-06-23",
-              "distancePct": 18.219,
+              "distancePct": 17.796,
               "insideZone": false
             },
             {
@@ -3357,7 +3357,7 @@
               "top": 11.47,
               "bottom": 11.29,
               "date": "2026-04-13",
-              "distancePct": 40.968,
+              "distancePct": 40.662,
               "insideZone": false
             },
             {
@@ -3365,7 +3365,7 @@
               "top": 10.91,
               "bottom": 10.86,
               "date": "2024-06-04",
-              "distancePct": 43.85,
+              "distancePct": 43.559,
               "insideZone": false
             },
             {
@@ -3373,7 +3373,7 @@
               "top": 7.55,
               "bottom": 7.51,
               "date": "2023-01-10",
-              "distancePct": 61.143,
+              "distancePct": 60.942,
               "insideZone": false
             },
             {
@@ -3381,7 +3381,7 @@
               "top": 7.3,
               "bottom": 7.11,
               "date": "2020-09-21",
-              "distancePct": 62.429,
+              "distancePct": 62.235,
               "insideZone": false
             },
             {
@@ -3389,7 +3389,7 @@
               "top": 6.14,
               "bottom": 5.85,
               "date": "2020-03-13",
-              "distancePct": 68.399,
+              "distancePct": 68.236,
               "insideZone": false
             }
           ],
@@ -3399,13 +3399,13 @@
               "top": 19.96,
               "bottom": 19.86,
               "date": "2026-10-28",
-              "distancePct": 2.213,
+              "distancePct": 2.742,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 19.43,
+          "lastPrice": 19.33,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -3419,7 +3419,7 @@
             "top": 16.89,
             "bottom": 16.57,
             "date": "2026-09-07",
-            "distancePct": 13.073,
+            "distancePct": 12.623,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3428,7 +3428,7 @@
               "top": 16.89,
               "bottom": 16.57,
               "date": "2026-09-07",
-              "distancePct": 13.073,
+              "distancePct": 12.623,
               "insideZone": false
             },
             {
@@ -3436,7 +3436,7 @@
               "top": 16.21,
               "bottom": 15.64,
               "date": "2026-06-22",
-              "distancePct": 16.572,
+              "distancePct": 16.141,
               "insideZone": false
             },
             {
@@ -3444,7 +3444,7 @@
               "top": 12.01,
               "bottom": 11.44,
               "date": "2026-02-23",
-              "distancePct": 38.188,
+              "distancePct": 37.869,
               "insideZone": false
             },
             {
@@ -3452,7 +3452,7 @@
               "top": 11.32,
               "bottom": 10.73,
               "date": "2024-08-05",
-              "distancePct": 41.74,
+              "distancePct": 41.438,
               "insideZone": false
             },
             {
@@ -3460,7 +3460,7 @@
               "top": 9.63,
               "bottom": 9.39,
               "date": "2023-10-30",
-              "distancePct": 50.437,
+              "distancePct": 50.181,
               "insideZone": false
             },
             {
@@ -3468,7 +3468,7 @@
               "top": 7.64,
               "bottom": 7.51,
               "date": "2023-01-09",
-              "distancePct": 60.679,
+              "distancePct": 60.476,
               "insideZone": false
             }
           ],
@@ -3646,7 +3646,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 29.42,
+          "lastPrice": 29.49,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -3660,7 +3660,7 @@
             "top": 26.84,
             "bottom": 26.2,
             "date": "2026-03-23",
-            "distancePct": 8.77,
+            "distancePct": 8.986,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3669,7 +3669,7 @@
               "top": 26.84,
               "bottom": 26.2,
               "date": "2026-03-23",
-              "distancePct": 8.77,
+              "distancePct": 8.986,
               "insideZone": false
             },
             {
@@ -3677,7 +3677,7 @@
               "top": 25.59,
               "bottom": 25.44,
               "date": "2025-12-31",
-              "distancePct": 13.018,
+              "distancePct": 13.225,
               "insideZone": false
             },
             {
@@ -3685,7 +3685,7 @@
               "top": 16.75,
               "bottom": 15.6,
               "date": "2025-04-07",
-              "distancePct": 43.066,
+              "distancePct": 43.201,
               "insideZone": false
             },
             {
@@ -3693,7 +3693,7 @@
               "top": 13.04,
               "bottom": 12.8,
               "date": "2023-01-03",
-              "distancePct": 55.676,
+              "distancePct": 55.782,
               "insideZone": false
             },
             {
@@ -3701,7 +3701,7 @@
               "top": 9.51,
               "bottom": 9.37,
               "date": "2020-03-19",
-              "distancePct": 67.675,
+              "distancePct": 67.752,
               "insideZone": false
             }
           ],
@@ -3719,15 +3719,15 @@
               "top": 30.3,
               "bottom": 29.47,
               "date": "2026-10-28",
-              "distancePct": 0.17,
-              "insideZone": false
+              "distancePct": 0.0,
+              "insideZone": true
             },
             {
               "kind": "internal",
               "top": 32.07,
               "bottom": 31.7,
               "date": "2026-10-07",
-              "distancePct": 7.75,
+              "distancePct": 7.494,
               "insideZone": false
             },
             {
@@ -3735,13 +3735,13 @@
               "top": 32.07,
               "bottom": 31.7,
               "date": "2026-10-07",
-              "distancePct": 7.75,
+              "distancePct": 7.494,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 29.42,
+          "lastPrice": 29.49,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -3755,7 +3755,7 @@
             "top": 28.08,
             "bottom": 26.2,
             "date": "2026-03-23",
-            "distancePct": 4.555,
+            "distancePct": 4.781,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3764,7 +3764,7 @@
               "top": 28.08,
               "bottom": 26.2,
               "date": "2026-03-23",
-              "distancePct": 4.555,
+              "distancePct": 4.781,
               "insideZone": false
             },
             {
@@ -3772,7 +3772,7 @@
               "top": 23.88,
               "bottom": 23.02,
               "date": "2025-10-13",
-              "distancePct": 18.831,
+              "distancePct": 19.023,
               "insideZone": false
             },
             {
@@ -3780,7 +3780,7 @@
               "top": 22.4,
               "bottom": 21.84,
               "date": "2025-09-01",
-              "distancePct": 23.861,
+              "distancePct": 24.042,
               "insideZone": false
             },
             {
@@ -3788,7 +3788,7 @@
               "top": 18.48,
               "bottom": 17.51,
               "date": "2024-09-09",
-              "distancePct": 37.186,
+              "distancePct": 37.335,
               "insideZone": false
             },
             {
@@ -3796,7 +3796,7 @@
               "top": 18.19,
               "bottom": 17.54,
               "date": "2025-04-14",
-              "distancePct": 38.171,
+              "distancePct": 38.318,
               "insideZone": false
             },
             {
@@ -3804,7 +3804,7 @@
               "top": 13.24,
               "bottom": 12.8,
               "date": "2023-01-02",
-              "distancePct": 54.997,
+              "distancePct": 55.103,
               "insideZone": false
             },
             {
@@ -3812,7 +3812,7 @@
               "top": 10.85,
               "bottom": 10.16,
               "date": "2020-04-06",
-              "distancePct": 63.12,
+              "distancePct": 63.208,
               "insideZone": false
             }
           ],
@@ -3822,7 +3822,7 @@
               "top": 32.07,
               "bottom": 30.91,
               "date": "2026-10-05",
-              "distancePct": 5.065,
+              "distancePct": 4.815,
               "insideZone": false
             }
           ]
@@ -3835,7 +3835,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 52.44,
+          "lastPrice": 52.21,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -3849,7 +3849,7 @@
             "top": 45.6,
             "bottom": 44.77,
             "date": "2026-03-31",
-            "distancePct": 13.043,
+            "distancePct": 12.66,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3858,7 +3858,7 @@
               "top": 45.6,
               "bottom": 44.77,
               "date": "2026-03-31",
-              "distancePct": 13.043,
+              "distancePct": 12.66,
               "insideZone": false
             },
             {
@@ -3866,7 +3866,7 @@
               "top": 45.6,
               "bottom": 44.77,
               "date": "2026-03-31",
-              "distancePct": 13.043,
+              "distancePct": 12.66,
               "insideZone": false
             },
             {
@@ -3874,7 +3874,7 @@
               "top": 44.77,
               "bottom": 44.44,
               "date": "2025-07-02",
-              "distancePct": 14.626,
+              "distancePct": 14.25,
               "insideZone": false
             },
             {
@@ -3882,7 +3882,7 @@
               "top": 34.34,
               "bottom": 33.36,
               "date": "2025-04-09",
-              "distancePct": 34.516,
+              "distancePct": 34.227,
               "insideZone": false
             },
             {
@@ -3890,7 +3890,7 @@
               "top": 29.9,
               "bottom": 29.75,
               "date": "2023-10-27",
-              "distancePct": 42.982,
+              "distancePct": 42.731,
               "insideZone": false
             },
             {
@@ -3898,7 +3898,7 @@
               "top": 23.28,
               "bottom": 22.7,
               "date": "2022-11-04",
-              "distancePct": 55.606,
+              "distancePct": 55.411,
               "insideZone": false
             }
           ],
@@ -3908,7 +3908,7 @@
               "top": 54.65,
               "bottom": 54.19,
               "date": "2026-11-13",
-              "distancePct": 3.337,
+              "distancePct": 3.792,
               "insideZone": false
             },
             {
@@ -3916,7 +3916,7 @@
               "top": 59.99,
               "bottom": 59.72,
               "date": "2026-06-03",
-              "distancePct": 13.883,
+              "distancePct": 14.384,
               "insideZone": false
             },
             {
@@ -3924,7 +3924,7 @@
               "top": 59.98,
               "bottom": 59.82,
               "date": "2026-10-07",
-              "distancePct": 14.073,
+              "distancePct": 14.576,
               "insideZone": false
             },
             {
@@ -3932,13 +3932,13 @@
               "top": 59.98,
               "bottom": 59.82,
               "date": "2026-10-07",
-              "distancePct": 14.073,
+              "distancePct": 14.576,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 52.44,
+          "lastPrice": 52.21,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -3952,7 +3952,7 @@
             "top": 47.34,
             "bottom": 44.77,
             "date": "2026-03-30",
-            "distancePct": 9.725,
+            "distancePct": 9.328,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -3961,7 +3961,7 @@
               "top": 47.34,
               "bottom": 44.77,
               "date": "2026-03-30",
-              "distancePct": 9.725,
+              "distancePct": 9.328,
               "insideZone": false
             },
             {
@@ -3969,7 +3969,7 @@
               "top": 37.89,
               "bottom": 36.1,
               "date": "2025-04-21",
-              "distancePct": 27.746,
+              "distancePct": 27.428,
               "insideZone": false
             },
             {
@@ -3977,7 +3977,7 @@
               "top": 30.97,
               "bottom": 29.75,
               "date": "2023-10-23",
-              "distancePct": 40.942,
+              "distancePct": 40.682,
               "insideZone": false
             },
             {
@@ -3985,7 +3985,7 @@
               "top": 25.67,
               "bottom": 25.13,
               "date": "2023-02-27",
-              "distancePct": 51.049,
+              "distancePct": 50.833,
               "insideZone": false
             },
             {
@@ -3993,7 +3993,7 @@
               "top": 24.78,
               "bottom": 22.7,
               "date": "2022-10-31",
-              "distancePct": 52.746,
+              "distancePct": 52.538,
               "insideZone": false
             }
           ],
@@ -4003,7 +4003,7 @@
               "top": 59.98,
               "bottom": 58.94,
               "date": "2026-10-05",
-              "distancePct": 12.395,
+              "distancePct": 12.89,
               "insideZone": false
             }
           ]
@@ -4016,7 +4016,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 9.64,
+          "lastPrice": 9.53,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -4030,7 +4030,7 @@
             "top": 6.78,
             "bottom": 6.68,
             "date": "2025-04-22",
-            "distancePct": 29.668,
+            "distancePct": 28.856,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4039,7 +4039,7 @@
               "top": 6.78,
               "bottom": 6.68,
               "date": "2025-04-22",
-              "distancePct": 29.668,
+              "distancePct": 28.856,
               "insideZone": false
             },
             {
@@ -4047,7 +4047,7 @@
               "top": 5.8,
               "bottom": 5.29,
               "date": "2025-04-07",
-              "distancePct": 39.834,
+              "distancePct": 39.14,
               "insideZone": false
             },
             {
@@ -4055,7 +4055,7 @@
               "top": 4.11,
               "bottom": 4.08,
               "date": "2022-12-29",
-              "distancePct": 57.365,
+              "distancePct": 56.873,
               "insideZone": false
             }
           ],
@@ -4065,7 +4065,7 @@
               "top": 10.75,
               "bottom": 10.33,
               "date": "2026-11-12",
-              "distancePct": 7.158,
+              "distancePct": 8.395,
               "insideZone": false
             },
             {
@@ -4073,7 +4073,7 @@
               "top": 13.58,
               "bottom": 13.5,
               "date": "2026-10-07",
-              "distancePct": 40.041,
+              "distancePct": 41.658,
               "insideZone": false
             },
             {
@@ -4081,7 +4081,7 @@
               "top": 13.58,
               "bottom": 13.5,
               "date": "2026-10-07",
-              "distancePct": 40.041,
+              "distancePct": 41.658,
               "insideZone": false
             },
             {
@@ -4089,7 +4089,7 @@
               "top": 18.85,
               "bottom": 18.73,
               "date": "2026-06-16",
-              "distancePct": 94.295,
+              "distancePct": 96.537,
               "insideZone": false
             },
             {
@@ -4097,13 +4097,13 @@
               "top": 19.33,
               "bottom": 19.17,
               "date": "2026-06-03",
-              "distancePct": 98.859,
+              "distancePct": 101.154,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 9.64,
+          "lastPrice": 9.53,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -4117,7 +4117,7 @@
             "top": 7.5,
             "bottom": 6.68,
             "date": "2025-04-21",
-            "distancePct": 22.199,
+            "distancePct": 21.301,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4126,7 +4126,7 @@
               "top": 7.5,
               "bottom": 6.68,
               "date": "2025-04-21",
-              "distancePct": 22.199,
+              "distancePct": 21.301,
               "insideZone": false
             },
             {
@@ -4134,7 +4134,7 @@
               "top": 7.5,
               "bottom": 6.68,
               "date": "2025-04-21",
-              "distancePct": 22.199,
+              "distancePct": 21.301,
               "insideZone": false
             },
             {
@@ -4142,7 +4142,7 @@
               "top": 5.3,
               "bottom": 5.02,
               "date": "2023-02-27",
-              "distancePct": 45.021,
+              "distancePct": 44.386,
               "insideZone": false
             },
             {
@@ -4150,7 +4150,7 @@
               "top": 4.34,
               "bottom": 4.08,
               "date": "2022-12-26",
-              "distancePct": 54.979,
+              "distancePct": 54.46,
               "insideZone": false
             }
           ],
@@ -4160,7 +4160,7 @@
               "top": 13.58,
               "bottom": 13.05,
               "date": "2026-10-05",
-              "distancePct": 35.373,
+              "distancePct": 36.936,
               "insideZone": false
             }
           ]
@@ -4173,7 +4173,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 60.22,
+          "lastPrice": 59.93,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -4187,7 +4187,7 @@
             "top": 49.89,
             "bottom": 49.14,
             "date": "2026-03-31",
-            "distancePct": 17.154,
+            "distancePct": 16.753,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4196,7 +4196,7 @@
               "top": 49.89,
               "bottom": 49.14,
               "date": "2026-03-31",
-              "distancePct": 17.154,
+              "distancePct": 16.753,
               "insideZone": false
             },
             {
@@ -4204,7 +4204,7 @@
               "top": 48.38,
               "bottom": 48.11,
               "date": "2025-05-26",
-              "distancePct": 19.661,
+              "distancePct": 19.272,
               "insideZone": false
             },
             {
@@ -4212,7 +4212,7 @@
               "top": 42.0,
               "bottom": 41.23,
               "date": "2025-04-22",
-              "distancePct": 30.256,
+              "distancePct": 29.918,
               "insideZone": false
             },
             {
@@ -4220,7 +4220,7 @@
               "top": 42.0,
               "bottom": 41.23,
               "date": "2025-04-22",
-              "distancePct": 30.256,
+              "distancePct": 29.918,
               "insideZone": false
             },
             {
@@ -4228,7 +4228,7 @@
               "top": 40.77,
               "bottom": 40.41,
               "date": "2024-08-08",
-              "distancePct": 32.298,
+              "distancePct": 31.971,
               "insideZone": false
             },
             {
@@ -4236,7 +4236,7 @@
               "top": 39.86,
               "bottom": 39.61,
               "date": "2024-02-01",
-              "distancePct": 33.809,
+              "distancePct": 33.489,
               "insideZone": false
             },
             {
@@ -4244,7 +4244,7 @@
               "top": 36.87,
               "bottom": 36.75,
               "date": "2024-01-08",
-              "distancePct": 38.774,
+              "distancePct": 38.478,
               "insideZone": false
             },
             {
@@ -4252,7 +4252,7 @@
               "top": 24.63,
               "bottom": 24.55,
               "date": "2022-12-29",
-              "distancePct": 59.1,
+              "distancePct": 58.902,
               "insideZone": false
             }
           ],
@@ -4262,7 +4262,7 @@
               "top": 65.18,
               "bottom": 65.0,
               "date": "2026-10-08",
-              "distancePct": 7.938,
+              "distancePct": 8.46,
               "insideZone": false
             },
             {
@@ -4270,13 +4270,13 @@
               "top": 65.18,
               "bottom": 65.0,
               "date": "2026-10-08",
-              "distancePct": 7.938,
+              "distancePct": 8.46,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 60.22,
+          "lastPrice": 59.93,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -4290,7 +4290,7 @@
             "top": 51.19,
             "bottom": 49.14,
             "date": "2026-03-30",
-            "distancePct": 14.995,
+            "distancePct": 14.584,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4299,7 +4299,7 @@
               "top": 51.19,
               "bottom": 49.14,
               "date": "2026-03-30",
-              "distancePct": 14.995,
+              "distancePct": 14.584,
               "insideZone": false
             },
             {
@@ -4307,7 +4307,7 @@
               "top": 43.85,
               "bottom": 41.23,
               "date": "2025-04-21",
-              "distancePct": 27.184,
+              "distancePct": 26.831,
               "insideZone": false
             },
             {
@@ -4315,7 +4315,7 @@
               "top": 35.1,
               "bottom": 33.95,
               "date": "2023-10-23",
-              "distancePct": 41.714,
+              "distancePct": 41.432,
               "insideZone": false
             },
             {
@@ -4323,7 +4323,7 @@
               "top": 25.47,
               "bottom": 24.55,
               "date": "2022-12-26",
-              "distancePct": 57.705,
+              "distancePct": 57.5,
               "insideZone": false
             },
             {
@@ -4331,7 +4331,7 @@
               "top": 25.47,
               "bottom": 24.55,
               "date": "2022-12-26",
-              "distancePct": 57.705,
+              "distancePct": 57.5,
               "insideZone": false
             }
           ],
@@ -4341,7 +4341,7 @@
               "top": 65.18,
               "bottom": 64.08,
               "date": "2026-10-05",
-              "distancePct": 6.41,
+              "distancePct": 6.925,
               "insideZone": false
             }
           ]
@@ -4354,7 +4354,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 9.54,
+          "lastPrice": 9.58,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -4368,7 +4368,7 @@
             "top": 8.38,
             "bottom": 8.27,
             "date": "2026-08-26",
-            "distancePct": 12.159,
+            "distancePct": 12.526,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4377,7 +4377,7 @@
               "top": 8.38,
               "bottom": 8.27,
               "date": "2026-08-26",
-              "distancePct": 12.159,
+              "distancePct": 12.526,
               "insideZone": false
             },
             {
@@ -4385,7 +4385,7 @@
               "top": 6.92,
               "bottom": 6.82,
               "date": "2026-07-02",
-              "distancePct": 27.463,
+              "distancePct": 27.766,
               "insideZone": false
             },
             {
@@ -4393,7 +4393,7 @@
               "top": 5.55,
               "bottom": 5.46,
               "date": "2026-02-03",
-              "distancePct": 41.824,
+              "distancePct": 42.067,
               "insideZone": false
             },
             {
@@ -4401,7 +4401,7 @@
               "top": 5.29,
               "bottom": 5.2,
               "date": "2026-01-19",
-              "distancePct": 44.549,
+              "distancePct": 44.781,
               "insideZone": false
             },
             {
@@ -4409,7 +4409,7 @@
               "top": 5.06,
               "bottom": 4.93,
               "date": "2026-01-07",
-              "distancePct": 46.96,
+              "distancePct": 47.182,
               "insideZone": false
             },
             {
@@ -4417,7 +4417,7 @@
               "top": 4.96,
               "bottom": 4.87,
               "date": "2025-12-17",
-              "distancePct": 48.008,
+              "distancePct": 48.225,
               "insideZone": false
             },
             {
@@ -4425,7 +4425,7 @@
               "top": 4.56,
               "bottom": 4.5,
               "date": "2025-05-05",
-              "distancePct": 52.201,
+              "distancePct": 52.401,
               "insideZone": false
             },
             {
@@ -4433,7 +4433,7 @@
               "top": 3.45,
               "bottom": 3.35,
               "date": "2020-11-02",
-              "distancePct": 63.836,
+              "distancePct": 63.987,
               "insideZone": false
             }
           ],
@@ -4443,7 +4443,7 @@
               "top": 11.44,
               "bottom": 11.16,
               "date": "2026-10-30",
-              "distancePct": 16.981,
+              "distancePct": 16.493,
               "insideZone": false
             },
             {
@@ -4451,13 +4451,13 @@
               "top": 16.56,
               "bottom": 16.39,
               "date": "2020-01-06",
-              "distancePct": 71.803,
+              "distancePct": 71.086,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 9.54,
+          "lastPrice": 9.58,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -4471,7 +4471,7 @@
             "top": 8.27,
             "bottom": 7.56,
             "date": "2026-08-03",
-            "distancePct": 13.312,
+            "distancePct": 13.674,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4480,7 +4480,7 @@
               "top": 8.27,
               "bottom": 7.56,
               "date": "2026-08-03",
-              "distancePct": 13.312,
+              "distancePct": 13.674,
               "insideZone": false
             },
             {
@@ -4488,7 +4488,7 @@
               "top": 5.12,
               "bottom": 4.87,
               "date": "2025-12-15",
-              "distancePct": 46.331,
+              "distancePct": 46.555,
               "insideZone": false
             },
             {
@@ -4496,7 +4496,7 @@
               "top": 4.87,
               "bottom": 4.5,
               "date": "2025-05-05",
-              "distancePct": 48.952,
+              "distancePct": 49.165,
               "insideZone": false
             },
             {
@@ -4504,7 +4504,7 @@
               "top": 3.85,
               "bottom": 3.35,
               "date": "2020-11-02",
-              "distancePct": 59.644,
+              "distancePct": 59.812,
               "insideZone": false
             }
           ],
@@ -4514,7 +4514,7 @@
               "top": 16.84,
               "bottom": 15.22,
               "date": "2020-01-06",
-              "distancePct": 59.539,
+              "distancePct": 58.873,
               "insideZone": false
             },
             {
@@ -4522,7 +4522,7 @@
               "top": 16.9,
               "bottom": 15.81,
               "date": "2019-09-16",
-              "distancePct": 65.723,
+              "distancePct": 65.031,
               "insideZone": false
             },
             {
@@ -4530,7 +4530,7 @@
               "top": 18.3,
               "bottom": 17.69,
               "date": "2019-04-22",
-              "distancePct": 85.43,
+              "distancePct": 84.656,
               "insideZone": false
             },
             {
@@ -4538,7 +4538,7 @@
               "top": 57.5,
               "bottom": 54.42,
               "date": "2013-08-26",
-              "distancePct": 470.44,
+              "distancePct": 468.058,
               "insideZone": false
             }
           ]
@@ -4551,7 +4551,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 15.32,
+          "lastPrice": 15.39,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -4565,7 +4565,7 @@
             "top": 13.49,
             "bottom": 12.97,
             "date": "2026-10-02",
-            "distancePct": 11.945,
+            "distancePct": 12.346,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4574,7 +4574,7 @@
               "top": 13.49,
               "bottom": 12.97,
               "date": "2026-10-02",
-              "distancePct": 11.945,
+              "distancePct": 12.346,
               "insideZone": false
             },
             {
@@ -4582,7 +4582,7 @@
               "top": 7.73,
               "bottom": 7.43,
               "date": "2023-10-30",
-              "distancePct": 49.543,
+              "distancePct": 49.773,
               "insideZone": false
             },
             {
@@ -4590,7 +4590,7 @@
               "top": 4.96,
               "bottom": 4.73,
               "date": "2020-09-15",
-              "distancePct": 67.624,
+              "distancePct": 67.771,
               "insideZone": false
             },
             {
@@ -4598,7 +4598,7 @@
               "top": 2.24,
               "bottom": 2.15,
               "date": "2017-04-27",
-              "distancePct": 85.379,
+              "distancePct": 85.445,
               "insideZone": false
             },
             {
@@ -4606,7 +4606,7 @@
               "top": 0.9,
               "bottom": 0.89,
               "date": "2016-03-29",
-              "distancePct": 94.125,
+              "distancePct": 94.152,
               "insideZone": false
             },
             {
@@ -4614,7 +4614,7 @@
               "top": 0.62,
               "bottom": 0.62,
               "date": "2014-10-08",
-              "distancePct": 95.953,
+              "distancePct": 95.971,
               "insideZone": false
             }
           ],
@@ -4624,7 +4624,7 @@
               "top": 19.395,
               "bottom": 18.61,
               "date": "2026-08-07",
-              "distancePct": 21.475,
+              "distancePct": 20.923,
               "insideZone": false
             },
             {
@@ -4632,7 +4632,7 @@
               "top": 21.13,
               "bottom": 20.09,
               "date": "2025-10-22",
-              "distancePct": 31.136,
+              "distancePct": 30.539,
               "insideZone": false
             },
             {
@@ -4640,7 +4640,7 @@
               "top": 21.96,
               "bottom": 21.29,
               "date": "2025-08-27",
-              "distancePct": 38.969,
+              "distancePct": 38.337,
               "insideZone": false
             },
             {
@@ -4648,13 +4648,13 @@
               "top": 25.33,
               "bottom": 24.63,
               "date": "2025-08-07",
-              "distancePct": 60.77,
+              "distancePct": 60.039,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 15.32,
+          "lastPrice": 15.39,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -4668,7 +4668,7 @@
             "top": 11.2,
             "bottom": 10.34,
             "date": "2024-04-15",
-            "distancePct": 26.893,
+            "distancePct": 27.225,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4677,7 +4677,7 @@
               "top": 11.2,
               "bottom": 10.34,
               "date": "2024-04-15",
-              "distancePct": 26.893,
+              "distancePct": 27.225,
               "insideZone": false
             },
             {
@@ -4685,7 +4685,7 @@
               "top": 8.05,
               "bottom": 7.47,
               "date": "2023-03-20",
-              "distancePct": 47.454,
+              "distancePct": 47.693,
               "insideZone": false
             },
             {
@@ -4693,7 +4693,7 @@
               "top": 3.14,
               "bottom": 2.64,
               "date": "2020-04-06",
-              "distancePct": 79.504,
+              "distancePct": 79.597,
               "insideZone": false
             },
             {
@@ -4701,7 +4701,7 @@
               "top": 0.95,
               "bottom": 0.89,
               "date": "2016-03-28",
-              "distancePct": 93.799,
+              "distancePct": 93.827,
               "insideZone": false
             }
           ],
@@ -4711,7 +4711,7 @@
               "top": 18.82,
               "bottom": 18.14,
               "date": "2026-08-10",
-              "distancePct": 18.407,
+              "distancePct": 17.869,
               "insideZone": false
             },
             {
@@ -4719,7 +4719,7 @@
               "top": 20.575,
               "bottom": 19.67,
               "date": "2025-10-27",
-              "distancePct": 28.394,
+              "distancePct": 27.81,
               "insideZone": false
             },
             {
@@ -4727,7 +4727,7 @@
               "top": 22.98,
               "bottom": 21.57,
               "date": "2025-07-21",
-              "distancePct": 40.796,
+              "distancePct": 40.156,
               "insideZone": false
             },
             {
@@ -4735,7 +4735,7 @@
               "top": 26.21,
               "bottom": 25.24,
               "date": "2025-01-27",
-              "distancePct": 64.752,
+              "distancePct": 64.003,
               "insideZone": false
             }
           ]
@@ -4748,7 +4748,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 26.92,
+          "lastPrice": 26.72,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -4762,7 +4762,7 @@
             "top": 21.29,
             "bottom": 21.08,
             "date": "2024-11-14",
-            "distancePct": 20.914,
+            "distancePct": 20.322,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4771,7 +4771,7 @@
               "top": 21.29,
               "bottom": 21.08,
               "date": "2024-11-14",
-              "distancePct": 20.914,
+              "distancePct": 20.322,
               "insideZone": false
             },
             {
@@ -4779,7 +4779,7 @@
               "top": 16.73,
               "bottom": 16.56,
               "date": "2023-12-12",
-              "distancePct": 37.853,
+              "distancePct": 37.388,
               "insideZone": false
             },
             {
@@ -4787,7 +4787,7 @@
               "top": 12.96,
               "bottom": 12.91,
               "date": "2019-04-24",
-              "distancePct": 51.857,
+              "distancePct": 51.497,
               "insideZone": false
             }
           ],
@@ -4797,7 +4797,7 @@
               "top": 31.09,
               "bottom": 30.45,
               "date": "2026-11-05",
-              "distancePct": 13.113,
+              "distancePct": 13.96,
               "insideZone": false
             },
             {
@@ -4805,7 +4805,7 @@
               "top": 32.89,
               "bottom": 32.63,
               "date": "2026-09-21",
-              "distancePct": 21.211,
+              "distancePct": 22.118,
               "insideZone": false
             },
             {
@@ -4813,7 +4813,7 @@
               "top": 35.23,
               "bottom": 34.65,
               "date": "2026-08-25",
-              "distancePct": 28.715,
+              "distancePct": 29.678,
               "insideZone": false
             },
             {
@@ -4821,7 +4821,7 @@
               "top": 36.09,
               "bottom": 35.84,
               "date": "2026-06-01",
-              "distancePct": 33.135,
+              "distancePct": 34.132,
               "insideZone": false
             },
             {
@@ -4829,7 +4829,7 @@
               "top": 37.9,
               "bottom": 37.37,
               "date": "2026-05-12",
-              "distancePct": 38.819,
+              "distancePct": 39.858,
               "insideZone": false
             },
             {
@@ -4837,7 +4837,7 @@
               "top": 38.68,
               "bottom": 38.27,
               "date": "2026-04-15",
-              "distancePct": 42.162,
+              "distancePct": 43.226,
               "insideZone": false
             },
             {
@@ -4845,13 +4845,13 @@
               "top": 42.74,
               "bottom": 42.27,
               "date": "2026-03-03",
-              "distancePct": 57.021,
+              "distancePct": 58.196,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 26.92,
+          "lastPrice": 26.72,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -4865,7 +4865,7 @@
             "top": 22.05,
             "bottom": 21.32,
             "date": "2024-12-16",
-            "distancePct": 18.091,
+            "distancePct": 17.478,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4874,7 +4874,7 @@
               "top": 22.05,
               "bottom": 21.32,
               "date": "2024-12-16",
-              "distancePct": 18.091,
+              "distancePct": 17.478,
               "insideZone": false
             },
             {
@@ -4882,7 +4882,7 @@
               "top": 19.59,
               "bottom": 19.14,
               "date": "2024-06-24",
-              "distancePct": 27.229,
+              "distancePct": 26.684,
               "insideZone": false
             },
             {
@@ -4890,7 +4890,7 @@
               "top": 14.46,
               "bottom": 14.09,
               "date": "2022-09-26",
-              "distancePct": 46.285,
+              "distancePct": 45.883,
               "insideZone": false
             },
             {
@@ -4898,7 +4898,7 @@
               "top": 12.47,
               "bottom": 12.0,
               "date": "2018-08-13",
-              "distancePct": 53.678,
+              "distancePct": 53.331,
               "insideZone": false
             }
           ],
@@ -4908,7 +4908,7 @@
               "top": 35.23,
               "bottom": 34.29,
               "date": "2026-08-24",
-              "distancePct": 27.377,
+              "distancePct": 28.331,
               "insideZone": false
             },
             {
@@ -4916,7 +4916,7 @@
               "top": 38.36,
               "bottom": 37.01,
               "date": "2026-04-20",
-              "distancePct": 37.481,
+              "distancePct": 38.51,
               "insideZone": false
             },
             {
@@ -4924,7 +4924,7 @@
               "top": 41.75,
               "bottom": 40.58,
               "date": "2026-02-23",
-              "distancePct": 50.743,
+              "distancePct": 51.871,
               "insideZone": false
             }
           ]
@@ -4937,7 +4937,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 27.79,
+          "lastPrice": 28.185,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -4951,7 +4951,7 @@
             "top": 26.28,
             "bottom": 25.91,
             "date": "2026-11-23",
-            "distancePct": 5.434,
+            "distancePct": 6.759,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -4960,7 +4960,7 @@
               "top": 26.28,
               "bottom": 25.91,
               "date": "2026-11-23",
-              "distancePct": 5.434,
+              "distancePct": 6.759,
               "insideZone": false
             },
             {
@@ -4968,7 +4968,7 @@
               "top": 25.89,
               "bottom": 25.16,
               "date": "2026-10-28",
-              "distancePct": 6.837,
+              "distancePct": 8.143,
               "insideZone": false
             },
             {
@@ -4976,7 +4976,7 @@
               "top": 23.3,
               "bottom": 22.65,
               "date": "2026-09-23",
-              "distancePct": 16.157,
+              "distancePct": 17.332,
               "insideZone": false
             },
             {
@@ -4984,7 +4984,7 @@
               "top": 22.17,
               "bottom": 21.8,
               "date": "2026-09-09",
-              "distancePct": 20.223,
+              "distancePct": 21.341,
               "insideZone": false
             },
             {
@@ -4992,7 +4992,7 @@
               "top": 21.97,
               "bottom": 21.5,
               "date": "2026-08-24",
-              "distancePct": 20.943,
+              "distancePct": 22.051,
               "insideZone": false
             },
             {
@@ -5000,7 +5000,7 @@
               "top": 20.79,
               "bottom": 20.28,
               "date": "2026-03-12",
-              "distancePct": 25.189,
+              "distancePct": 26.237,
               "insideZone": false
             },
             {
@@ -5008,7 +5008,7 @@
               "top": 19.02,
               "bottom": 18.57,
               "date": "2025-12-04",
-              "distancePct": 31.558,
+              "distancePct": 32.517,
               "insideZone": false
             },
             {
@@ -5016,7 +5016,7 @@
               "top": 15.8,
               "bottom": 15.41,
               "date": "2024-08-28",
-              "distancePct": 43.145,
+              "distancePct": 43.942,
               "insideZone": false
             },
             {
@@ -5024,7 +5024,7 @@
               "top": 14.25,
               "bottom": 13.8,
               "date": "2023-12-14",
-              "distancePct": 48.723,
+              "distancePct": 49.441,
               "insideZone": false
             },
             {
@@ -5032,14 +5032,14 @@
               "top": 11.69,
               "bottom": 11.205,
               "date": "2022-09-28",
-              "distancePct": 57.935,
+              "distancePct": 58.524,
               "insideZone": false
             }
           ],
           "bearishOrderBlocks": []
         },
         "1wk": {
-          "lastPrice": 27.79,
+          "lastPrice": 28.185,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -5053,7 +5053,7 @@
             "top": 22.46,
             "bottom": 21.5,
             "date": "2026-08-24",
-            "distancePct": 19.18,
+            "distancePct": 20.312,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5062,7 +5062,7 @@
               "top": 22.46,
               "bottom": 21.5,
               "date": "2026-08-24",
-              "distancePct": 19.18,
+              "distancePct": 20.312,
               "insideZone": false
             },
             {
@@ -5070,7 +5070,7 @@
               "top": 21.0,
               "bottom": 20.02,
               "date": "2026-03-09",
-              "distancePct": 24.433,
+              "distancePct": 25.492,
               "insideZone": false
             },
             {
@@ -5078,7 +5078,7 @@
               "top": 16.13,
               "bottom": 15.41,
               "date": "2024-08-26",
-              "distancePct": 41.958,
+              "distancePct": 42.771,
               "insideZone": false
             },
             {
@@ -5086,7 +5086,7 @@
               "top": 14.705,
               "bottom": 13.8,
               "date": "2023-12-11",
-              "distancePct": 47.085,
+              "distancePct": 47.827,
               "insideZone": false
             },
             {
@@ -5094,7 +5094,7 @@
               "top": 11.85,
               "bottom": 11.205,
               "date": "2022-09-26",
-              "distancePct": 57.359,
+              "distancePct": 57.956,
               "insideZone": false
             },
             {
@@ -5102,7 +5102,7 @@
               "top": 7.72,
               "bottom": 7.18,
               "date": "2020-05-11",
-              "distancePct": 72.22,
+              "distancePct": 72.61,
               "insideZone": false
             },
             {
@@ -5110,7 +5110,7 @@
               "top": 6.2865,
               "bottom": 5.7915,
               "date": "2001-10-08",
-              "distancePct": 77.379,
+              "distancePct": 77.696,
               "insideZone": false
             },
             {
@@ -5118,7 +5118,7 @@
               "top": 2.6136,
               "bottom": 2.6136,
               "date": "1994-07-04",
-              "distancePct": 90.595,
+              "distancePct": 90.727,
               "insideZone": false
             },
             {
@@ -5126,7 +5126,7 @@
               "top": 1.9325,
               "bottom": 1.9325,
               "date": "1992-11-02",
-              "distancePct": 93.046,
+              "distancePct": 93.144,
               "insideZone": false
             }
           ],
@@ -5140,7 +5140,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 18.95,
+          "lastPrice": 18.86,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -5154,7 +5154,7 @@
             "top": 17.48,
             "bottom": 17.22,
             "date": "2026-10-01",
-            "distancePct": 7.757,
+            "distancePct": 7.317,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5163,7 +5163,7 @@
               "top": 17.48,
               "bottom": 17.22,
               "date": "2026-10-01",
-              "distancePct": 7.757,
+              "distancePct": 7.317,
               "insideZone": false
             },
             {
@@ -5171,7 +5171,7 @@
               "top": 17.22,
               "bottom": 16.95,
               "date": "2026-06-09",
-              "distancePct": 9.129,
+              "distancePct": 8.696,
               "insideZone": false
             },
             {
@@ -5179,7 +5179,7 @@
               "top": 17.15,
               "bottom": 16.83,
               "date": "2026-05-14",
-              "distancePct": 9.499,
+              "distancePct": 9.067,
               "insideZone": false
             },
             {
@@ -5187,7 +5187,7 @@
               "top": 17.03,
               "bottom": 16.81,
               "date": "2026-01-21",
-              "distancePct": 10.132,
+              "distancePct": 9.703,
               "insideZone": false
             },
             {
@@ -5195,7 +5195,7 @@
               "top": 11.36,
               "bottom": 11.23,
               "date": "2023-10-30",
-              "distancePct": 40.053,
+              "distancePct": 39.767,
               "insideZone": false
             },
             {
@@ -5203,31 +5203,31 @@
               "top": 8.01,
               "bottom": 7.92,
               "date": "2020-09-22",
-              "distancePct": 57.731,
+              "distancePct": 57.529,
               "insideZone": false
             }
           ],
           "bearishOrderBlocks": [
             {
               "kind": "internal",
-              "top": 19.06,
-              "bottom": 18.94,
-              "date": "2026-11-16",
-              "distancePct": 0.0,
-              "insideZone": true
-            },
-            {
-              "kind": "internal",
               "top": 19.25,
               "bottom": 18.93,
               "date": "2026-08-05",
-              "distancePct": 0.0,
-              "insideZone": true
+              "distancePct": 0.371,
+              "insideZone": false
+            },
+            {
+              "kind": "internal",
+              "top": 19.06,
+              "bottom": 18.94,
+              "date": "2026-11-16",
+              "distancePct": 0.424,
+              "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 18.95,
+          "lastPrice": 18.86,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -5241,7 +5241,7 @@
             "top": 17.46,
             "bottom": 16.81,
             "date": "2026-01-19",
-            "distancePct": 7.863,
+            "distancePct": 7.423,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5250,7 +5250,7 @@
               "top": 17.46,
               "bottom": 16.81,
               "date": "2026-01-19",
-              "distancePct": 7.863,
+              "distancePct": 7.423,
               "insideZone": false
             },
             {
@@ -5258,7 +5258,7 @@
               "top": 15.66,
               "bottom": 15.0,
               "date": "2025-03-10",
-              "distancePct": 17.361,
+              "distancePct": 16.967,
               "insideZone": false
             },
             {
@@ -5266,7 +5266,7 @@
               "top": 13.53,
               "bottom": 13.01,
               "date": "2024-04-15",
-              "distancePct": 28.602,
+              "distancePct": 28.261,
               "insideZone": false
             },
             {
@@ -5274,7 +5274,7 @@
               "top": 11.7,
               "bottom": 11.23,
               "date": "2023-10-30",
-              "distancePct": 38.259,
+              "distancePct": 37.964,
               "insideZone": false
             },
             {
@@ -5282,7 +5282,7 @@
               "top": 11.37,
               "bottom": 11.07,
               "date": "2023-06-05",
-              "distancePct": 40.0,
+              "distancePct": 39.714,
               "insideZone": false
             },
             {
@@ -5290,7 +5290,7 @@
               "top": 11.24,
               "bottom": 10.95,
               "date": "2023-03-27",
-              "distancePct": 40.686,
+              "distancePct": 40.403,
               "insideZone": false
             },
             {
@@ -5298,7 +5298,7 @@
               "top": 7.8,
               "bottom": 7.3,
               "date": "2020-04-20",
-              "distancePct": 58.839,
+              "distancePct": 58.643,
               "insideZone": false
             }
           ],
@@ -5312,7 +5312,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 9.65,
+          "lastPrice": 9.61,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BEARISH",
           "internalTrend": "BEARISH",
@@ -5326,7 +5326,7 @@
             "top": 8.65,
             "bottom": 8.5,
             "date": "2025-12-17",
-            "distancePct": 10.363,
+            "distancePct": 9.99,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5335,7 +5335,7 @@
               "top": 8.65,
               "bottom": 8.5,
               "date": "2025-12-17",
-              "distancePct": 10.363,
+              "distancePct": 9.99,
               "insideZone": false
             },
             {
@@ -5343,7 +5343,7 @@
               "top": 6.11,
               "bottom": 5.94,
               "date": "2025-04-09",
-              "distancePct": 36.684,
+              "distancePct": 36.42,
               "insideZone": false
             }
           ],
@@ -5353,7 +5353,7 @@
               "top": 10.1,
               "bottom": 9.9,
               "date": "2026-11-12",
-              "distancePct": 2.591,
+              "distancePct": 3.018,
               "insideZone": false
             },
             {
@@ -5361,7 +5361,7 @@
               "top": 10.33,
               "bottom": 10.18,
               "date": "2026-10-12",
-              "distancePct": 5.492,
+              "distancePct": 5.931,
               "insideZone": false
             },
             {
@@ -5369,7 +5369,7 @@
               "top": 10.5,
               "bottom": 10.4,
               "date": "2026-09-23",
-              "distancePct": 7.772,
+              "distancePct": 8.221,
               "insideZone": false
             },
             {
@@ -5377,7 +5377,7 @@
               "top": 10.88,
               "bottom": 10.78,
               "date": "2026-09-09",
-              "distancePct": 11.71,
+              "distancePct": 12.175,
               "insideZone": false
             },
             {
@@ -5385,13 +5385,13 @@
               "top": 11.19,
               "bottom": 11.01,
               "date": "2026-08-26",
-              "distancePct": 14.093,
+              "distancePct": 14.568,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 9.65,
+          "lastPrice": 9.61,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -5405,7 +5405,7 @@
             "top": 6.8,
             "bottom": 6.36,
             "date": "2024-09-09",
-            "distancePct": 29.534,
+            "distancePct": 29.24,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5414,7 +5414,7 @@
               "top": 6.8,
               "bottom": 6.36,
               "date": "2024-09-09",
-              "distancePct": 29.534,
+              "distancePct": 29.24,
               "insideZone": false
             },
             {
@@ -5422,7 +5422,7 @@
               "top": 6.55,
               "bottom": 6.4,
               "date": "2025-04-14",
-              "distancePct": 32.124,
+              "distancePct": 31.842,
               "insideZone": false
             },
             {
@@ -5430,7 +5430,7 @@
               "top": 3.89,
               "bottom": 3.85,
               "date": "2016-09-12",
-              "distancePct": 59.689,
+              "distancePct": 59.521,
               "insideZone": false
             },
             {
@@ -5438,7 +5438,7 @@
               "top": 3.68,
               "bottom": 3.53,
               "date": "2016-05-09",
-              "distancePct": 61.865,
+              "distancePct": 61.707,
               "insideZone": false
             },
             {
@@ -5446,7 +5446,7 @@
               "top": 3.35,
               "bottom": 3.24,
               "date": "2016-04-04",
-              "distancePct": 65.285,
+              "distancePct": 65.14,
               "insideZone": false
             },
             {
@@ -5454,7 +5454,7 @@
               "top": 2.89,
               "bottom": 2.75,
               "date": "2016-01-18",
-              "distancePct": 70.052,
+              "distancePct": 69.927,
               "insideZone": false
             }
           ],
@@ -5464,7 +5464,7 @@
               "top": 11.19,
               "bottom": 10.91,
               "date": "2026-08-24",
-              "distancePct": 13.057,
+              "distancePct": 13.528,
               "insideZone": false
             }
           ]
@@ -5477,7 +5477,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 84.93,
+          "lastPrice": 84.72,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -5491,7 +5491,7 @@
             "top": 64.98,
             "bottom": 63.01,
             "date": "2025-04-09",
-            "distancePct": 23.49,
+            "distancePct": 23.3,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5500,7 +5500,7 @@
               "top": 64.98,
               "bottom": 63.01,
               "date": "2025-04-09",
-              "distancePct": 23.49,
+              "distancePct": 23.3,
               "insideZone": false
             },
             {
@@ -5508,7 +5508,7 @@
               "top": 63.45,
               "bottom": 62.01,
               "date": "2023-10-31",
-              "distancePct": 25.291,
+              "distancePct": 25.106,
               "insideZone": false
             },
             {
@@ -5516,7 +5516,7 @@
               "top": 56.38,
               "bottom": 55.87,
               "date": "2022-09-26",
-              "distancePct": 33.616,
+              "distancePct": 33.451,
               "insideZone": false
             },
             {
@@ -5524,7 +5524,7 @@
               "top": 51.26,
               "bottom": 48.0,
               "date": "2020-03-23",
-              "distancePct": 39.644,
+              "distancePct": 39.495,
               "insideZone": false
             }
           ],
@@ -5534,7 +5534,7 @@
               "top": 87.53,
               "bottom": 86.29,
               "date": "2026-11-12",
-              "distancePct": 1.601,
+              "distancePct": 1.853,
               "insideZone": false
             },
             {
@@ -5542,7 +5542,7 @@
               "top": 89.0,
               "bottom": 87.67,
               "date": "2026-10-29",
-              "distancePct": 3.226,
+              "distancePct": 3.482,
               "insideZone": false
             },
             {
@@ -5550,7 +5550,7 @@
               "top": 96.65,
               "bottom": 95.68,
               "date": "2026-10-06",
-              "distancePct": 12.657,
+              "distancePct": 12.937,
               "insideZone": false
             },
             {
@@ -5558,7 +5558,7 @@
               "top": 97.0,
               "bottom": 95.9,
               "date": "2026-08-14",
-              "distancePct": 12.917,
+              "distancePct": 13.196,
               "insideZone": false
             },
             {
@@ -5566,13 +5566,13 @@
               "top": 110.23,
               "bottom": 108.0,
               "date": "2026-07-01",
-              "distancePct": 27.164,
+              "distancePct": 27.479,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 84.93,
+          "lastPrice": 84.72,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -5586,7 +5586,7 @@
             "top": 68.09,
             "bottom": 64.2,
             "date": "2025-04-21",
-            "distancePct": 19.828,
+            "distancePct": 19.629,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5595,7 +5595,7 @@
               "top": 68.09,
               "bottom": 64.2,
               "date": "2025-04-21",
-              "distancePct": 19.828,
+              "distancePct": 19.629,
               "insideZone": false
             },
             {
@@ -5603,7 +5603,7 @@
               "top": 64.58,
               "bottom": 62.01,
               "date": "2023-10-30",
-              "distancePct": 23.961,
+              "distancePct": 23.772,
               "insideZone": false
             },
             {
@@ -5611,7 +5611,7 @@
               "top": 60.8,
               "bottom": 59.02,
               "date": "2022-12-26",
-              "distancePct": 28.412,
+              "distancePct": 28.234,
               "insideZone": false
             },
             {
@@ -5619,7 +5619,7 @@
               "top": 57.36,
               "bottom": 55.87,
               "date": "2022-09-26",
-              "distancePct": 32.462,
+              "distancePct": 32.295,
               "insideZone": false
             },
             {
@@ -5627,7 +5627,7 @@
               "top": 48.0,
               "bottom": 46.28,
               "date": "2018-12-24",
-              "distancePct": 43.483,
+              "distancePct": 43.343,
               "insideZone": false
             }
           ],
@@ -5637,7 +5637,7 @@
               "top": 97.08,
               "bottom": 91.1,
               "date": "2026-08-03",
-              "distancePct": 7.265,
+              "distancePct": 7.531,
               "insideZone": false
             }
           ]
@@ -5650,7 +5650,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 12.08,
+          "lastPrice": 12.21,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -5664,7 +5664,7 @@
             "top": 11.6,
             "bottom": 11.13,
             "date": "2026-11-13",
-            "distancePct": 3.974,
+            "distancePct": 4.996,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5673,7 +5673,7 @@
               "top": 11.6,
               "bottom": 11.13,
               "date": "2026-11-13",
-              "distancePct": 3.974,
+              "distancePct": 4.996,
               "insideZone": false
             },
             {
@@ -5681,7 +5681,7 @@
               "top": 9.26,
               "bottom": 9.21,
               "date": "2026-10-07",
-              "distancePct": 23.344,
+              "distancePct": 24.161,
               "insideZone": false
             },
             {
@@ -5689,7 +5689,7 @@
               "top": 9.26,
               "bottom": 9.21,
               "date": "2026-10-07",
-              "distancePct": 23.344,
+              "distancePct": 24.161,
               "insideZone": false
             },
             {
@@ -5697,7 +5697,7 @@
               "top": 1.18,
               "bottom": 1.165,
               "date": "2024-11-11",
-              "distancePct": 90.232,
+              "distancePct": 90.336,
               "insideZone": false
             }
           ],
@@ -5707,7 +5707,7 @@
               "top": 13.91,
               "bottom": 13.3,
               "date": "2026-11-25",
-              "distancePct": 10.099,
+              "distancePct": 8.927,
               "insideZone": false
             },
             {
@@ -5715,7 +5715,7 @@
               "top": 20.1,
               "bottom": 19.28,
               "date": "2026-03-31",
-              "distancePct": 59.603,
+              "distancePct": 57.903,
               "insideZone": false
             },
             {
@@ -5723,7 +5723,7 @@
               "top": 20.1,
               "bottom": 19.28,
               "date": "2026-03-31",
-              "distancePct": 59.603,
+              "distancePct": 57.903,
               "insideZone": false
             },
             {
@@ -5731,7 +5731,7 @@
               "top": 22.64,
               "bottom": 22.41,
               "date": "2025-06-23",
-              "distancePct": 85.513,
+              "distancePct": 83.538,
               "insideZone": false
             },
             {
@@ -5739,13 +5739,13 @@
               "top": 40.3,
               "bottom": 38.22,
               "date": "2025-04-09",
-              "distancePct": 216.391,
+              "distancePct": 213.022,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 12.08,
+          "lastPrice": 12.21,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -5759,7 +5759,7 @@
             "top": 9.59,
             "bottom": 9.21,
             "date": "2026-10-05",
-            "distancePct": 20.613,
+            "distancePct": 21.458,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5768,7 +5768,7 @@
               "top": 9.59,
               "bottom": 9.21,
               "date": "2026-10-05",
-              "distancePct": 20.613,
+              "distancePct": 21.458,
               "insideZone": false
             },
             {
@@ -5776,7 +5776,7 @@
               "top": 1.22,
               "bottom": 1.165,
               "date": "2024-11-11",
-              "distancePct": 89.901,
+              "distancePct": 90.008,
               "insideZone": false
             },
             {
@@ -5784,7 +5784,7 @@
               "top": 1.22,
               "bottom": 1.165,
               "date": "2024-11-11",
-              "distancePct": 89.901,
+              "distancePct": 90.008,
               "insideZone": false
             }
           ],
@@ -5794,7 +5794,7 @@
               "top": 20.1,
               "bottom": 17.68,
               "date": "2026-03-30",
-              "distancePct": 46.358,
+              "distancePct": 44.799,
               "insideZone": false
             },
             {
@@ -5802,7 +5802,7 @@
               "top": 35.18,
               "bottom": 31.29,
               "date": "2025-04-21",
-              "distancePct": 159.023,
+              "distancePct": 156.265,
               "insideZone": false
             }
           ]
@@ -5815,7 +5815,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 78.9,
+          "lastPrice": 78.58,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
@@ -5829,7 +5829,7 @@
             "top": 75.32,
             "bottom": 73.03,
             "date": "2026-10-29",
-            "distancePct": 4.537,
+            "distancePct": 4.149,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5838,7 +5838,7 @@
               "top": 75.32,
               "bottom": 73.03,
               "date": "2026-10-29",
-              "distancePct": 4.537,
+              "distancePct": 4.149,
               "insideZone": false
             },
             {
@@ -5846,7 +5846,7 @@
               "top": 73.91,
               "bottom": 72.08,
               "date": "2026-09-24",
-              "distancePct": 6.324,
+              "distancePct": 5.943,
               "insideZone": false
             },
             {
@@ -5854,7 +5854,7 @@
               "top": 72.0,
               "bottom": 70.8,
               "date": "2026-05-13",
-              "distancePct": 8.745,
+              "distancePct": 8.374,
               "insideZone": false
             },
             {
@@ -5862,7 +5862,7 @@
               "top": 72.0,
               "bottom": 70.8,
               "date": "2026-05-13",
-              "distancePct": 8.745,
+              "distancePct": 8.374,
               "insideZone": false
             },
             {
@@ -5870,7 +5870,7 @@
               "top": 70.18,
               "bottom": 68.0,
               "date": "2025-04-09",
-              "distancePct": 11.052,
+              "distancePct": 10.69,
               "insideZone": false
             },
             {
@@ -5878,7 +5878,7 @@
               "top": 66.94,
               "bottom": 66.245,
               "date": "2024-11-01",
-              "distancePct": 15.158,
+              "distancePct": 14.813,
               "insideZone": false
             },
             {
@@ -5886,7 +5886,7 @@
               "top": 64.29,
               "bottom": 63.06,
               "date": "2024-05-30",
-              "distancePct": 18.517,
+              "distancePct": 18.185,
               "insideZone": false
             },
             {
@@ -5894,7 +5894,7 @@
               "top": 50.39,
               "bottom": 49.57,
               "date": "2023-10-30",
-              "distancePct": 36.134,
+              "distancePct": 35.874,
               "insideZone": false
             }
           ],
@@ -5904,7 +5904,7 @@
               "top": 82.0,
               "bottom": 80.54,
               "date": "2026-11-11",
-              "distancePct": 2.079,
+              "distancePct": 2.494,
               "insideZone": false
             },
             {
@@ -5912,13 +5912,13 @@
               "top": 91.88,
               "bottom": 90.22,
               "date": "2026-08-06",
-              "distancePct": 14.347,
+              "distancePct": 14.813,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 78.9,
+          "lastPrice": 78.58,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -5932,7 +5932,7 @@
             "top": 73.04,
             "bottom": 70.8,
             "date": "2026-05-11",
-            "distancePct": 7.427,
+            "distancePct": 7.05,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -5941,7 +5941,7 @@
               "top": 73.04,
               "bottom": 70.8,
               "date": "2026-05-11",
-              "distancePct": 7.427,
+              "distancePct": 7.05,
               "insideZone": false
             },
             {
@@ -5949,7 +5949,7 @@
               "top": 72.46,
               "bottom": 68.65,
               "date": "2025-03-10",
-              "distancePct": 8.162,
+              "distancePct": 7.788,
               "insideZone": false
             },
             {
@@ -5957,7 +5957,7 @@
               "top": 64.95,
               "bottom": 63.06,
               "date": "2024-05-27",
-              "distancePct": 17.681,
+              "distancePct": 17.345,
               "insideZone": false
             },
             {
@@ -5965,7 +5965,7 @@
               "top": 52.355,
               "bottom": 49.57,
               "date": "2023-10-30",
-              "distancePct": 33.644,
+              "distancePct": 33.374,
               "insideZone": false
             },
             {
@@ -5973,7 +5973,7 @@
               "top": 48.94,
               "bottom": 46.64,
               "date": "2023-07-10",
-              "distancePct": 37.972,
+              "distancePct": 37.72,
               "insideZone": false
             },
             {
@@ -5981,7 +5981,7 @@
               "top": 43.81,
               "bottom": 41.43,
               "date": "2022-06-20",
-              "distancePct": 44.474,
+              "distancePct": 44.248,
               "insideZone": false
             },
             {
@@ -5989,7 +5989,7 @@
               "top": 29.9472,
               "bottom": 28.1253,
               "date": "2017-06-05",
-              "distancePct": 62.044,
+              "distancePct": 61.89,
               "insideZone": false
             },
             {
@@ -5997,7 +5997,7 @@
               "top": 21.2582,
               "bottom": 19.095,
               "date": "2011-08-08",
-              "distancePct": 73.057,
+              "distancePct": 72.947,
               "insideZone": false
             },
             {
@@ -6005,7 +6005,7 @@
               "top": 8.0655,
               "bottom": 7.7491,
               "date": "2000-05-22",
-              "distancePct": 89.778,
+              "distancePct": 89.736,
               "insideZone": false
             },
             {
@@ -6013,7 +6013,7 @@
               "top": 4.8001,
               "bottom": 4.8001,
               "date": "1996-08-05",
-              "distancePct": 93.916,
+              "distancePct": 93.891,
               "insideZone": false
             }
           ],
@@ -6027,21 +6027,21 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 24.09,
-          "lastBarDate": "2026-12-01",
+          "lastPrice": 24.29,
+          "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BEARISH",
           "guppyTrend": {
-            "sixMonth": false,
-            "oneYear": false,
-            "threeYear": false
+            "sixMonth": true,
+            "oneYear": true,
+            "threeYear": true
           },
           "nearestBullishOrderBlock": {
             "kind": "internal",
             "top": 23.38,
             "bottom": 23.31,
             "date": "2026-07-30",
-            "distancePct": 2.947,
+            "distancePct": 3.746,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -6050,7 +6050,7 @@
               "top": 23.38,
               "bottom": 23.31,
               "date": "2026-07-30",
-              "distancePct": 2.947,
+              "distancePct": 3.746,
               "insideZone": false
             },
             {
@@ -6058,7 +6058,7 @@
               "top": 23.0,
               "bottom": 22.72,
               "date": "2026-06-11",
-              "distancePct": 4.525,
+              "distancePct": 5.311,
               "insideZone": false
             },
             {
@@ -6066,7 +6066,7 @@
               "top": 21.04,
               "bottom": 20.88,
               "date": "2026-03-23",
-              "distancePct": 12.661,
+              "distancePct": 13.38,
               "insideZone": false
             },
             {
@@ -6074,7 +6074,7 @@
               "top": 21.04,
               "bottom": 20.88,
               "date": "2026-03-23",
-              "distancePct": 12.661,
+              "distancePct": 13.38,
               "insideZone": false
             },
             {
@@ -6082,7 +6082,7 @@
               "top": 20.81,
               "bottom": 20.81,
               "date": "2025-07-14",
-              "distancePct": 13.616,
+              "distancePct": 14.327,
               "insideZone": false
             },
             {
@@ -6090,7 +6090,7 @@
               "top": 19.11,
               "bottom": 18.88,
               "date": "2025-04-09",
-              "distancePct": 20.672,
+              "distancePct": 21.326,
               "insideZone": false
             },
             {
@@ -6098,7 +6098,7 @@
               "top": 13.88,
               "bottom": 13.88,
               "date": "2022-10-03",
-              "distancePct": 42.383,
+              "distancePct": 42.857,
               "insideZone": false
             },
             {
@@ -6106,7 +6106,7 @@
               "top": 12.33,
               "bottom": 12.29,
               "date": "2020-03-24",
-              "distancePct": 48.817,
+              "distancePct": 49.238,
               "insideZone": false
             },
             {
@@ -6114,7 +6114,7 @@
               "top": 11.36,
               "bottom": 11.36,
               "date": "2018-12-24",
-              "distancePct": 52.844,
+              "distancePct": 53.232,
               "insideZone": false
             }
           ],
@@ -6124,13 +6124,13 @@
               "top": 24.41,
               "bottom": 24.29,
               "date": "2026-11-13",
-              "distancePct": 0.83,
-              "insideZone": false
+              "distancePct": 0.0,
+              "insideZone": true
             }
           ]
         },
         "1wk": {
-          "lastPrice": 24.09,
+          "lastPrice": 24.29,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -6144,7 +6144,7 @@
             "top": 21.31,
             "bottom": 20.88,
             "date": "2026-03-23",
-            "distancePct": 11.54,
+            "distancePct": 12.268,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -6153,7 +6153,7 @@
               "top": 21.31,
               "bottom": 20.88,
               "date": "2026-03-23",
-              "distancePct": 11.54,
+              "distancePct": 12.268,
               "insideZone": false
             },
             {
@@ -6161,7 +6161,7 @@
               "top": 19.54,
               "bottom": 19.04,
               "date": "2025-04-21",
-              "distancePct": 18.888,
+              "distancePct": 19.555,
               "insideZone": false
             },
             {
@@ -6169,7 +6169,7 @@
               "top": 18.78,
               "bottom": 18.38,
               "date": "2024-09-09",
-              "distancePct": 22.042,
+              "distancePct": 22.684,
               "insideZone": false
             },
             {
@@ -6177,7 +6177,7 @@
               "top": 18.0,
               "bottom": 17.73,
               "date": "2024-04-22",
-              "distancePct": 25.28,
+              "distancePct": 25.895,
               "insideZone": false
             },
             {
@@ -6185,7 +6185,7 @@
               "top": 15.4,
               "bottom": 15.11,
               "date": "2023-10-30",
-              "distancePct": 36.073,
+              "distancePct": 36.599,
               "insideZone": false
             },
             {
@@ -6193,7 +6193,7 @@
               "top": 14.32,
               "bottom": 13.88,
               "date": "2022-10-03",
-              "distancePct": 40.556,
+              "distancePct": 41.046,
               "insideZone": false
             },
             {
@@ -6201,7 +6201,7 @@
               "top": 12.68,
               "bottom": 12.48,
               "date": "2020-03-30",
-              "distancePct": 47.364,
+              "distancePct": 47.797,
               "insideZone": false
             }
           ],
@@ -6215,7 +6215,7 @@
       "error": null,
       "timeframes": {
         "1d": {
-          "lastPrice": 60.25,
+          "lastPrice": 60.72,
           "lastBarDate": "2026-12-02",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -6229,7 +6229,7 @@
             "top": 45.4,
             "bottom": 43.55,
             "date": "2026-11-23",
-            "distancePct": 24.647,
+            "distancePct": 25.231,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -6238,7 +6238,7 @@
               "top": 45.4,
               "bottom": 43.55,
               "date": "2026-11-23",
-              "distancePct": 24.647,
+              "distancePct": 25.231,
               "insideZone": false
             },
             {
@@ -6246,7 +6246,7 @@
               "top": 32.09,
               "bottom": 31.02,
               "date": "2026-09-28",
-              "distancePct": 46.739,
+              "distancePct": 47.151,
               "insideZone": false
             },
             {
@@ -6254,7 +6254,7 @@
               "top": 30.78,
               "bottom": 29.87,
               "date": "2026-07-24",
-              "distancePct": 48.913,
+              "distancePct": 49.308,
               "insideZone": false
             },
             {
@@ -6262,7 +6262,7 @@
               "top": 26.01,
               "bottom": 25.15,
               "date": "2021-05-19",
-              "distancePct": 56.83,
+              "distancePct": 57.164,
               "insideZone": false
             },
             {
@@ -6270,7 +6270,7 @@
               "top": 19.72,
               "bottom": 18.325,
               "date": "2020-07-01",
-              "distancePct": 67.27,
+              "distancePct": 67.523,
               "insideZone": false
             }
           ],
@@ -6280,7 +6280,7 @@
               "top": 69.0,
               "bottom": 67.16,
               "date": "2026-01-08",
-              "distancePct": 11.469,
+              "distancePct": 10.606,
               "insideZone": false
             },
             {
@@ -6288,7 +6288,7 @@
               "top": 86.92,
               "bottom": 84.76,
               "date": "2025-10-27",
-              "distancePct": 40.681,
+              "distancePct": 39.592,
               "insideZone": false
             },
             {
@@ -6296,7 +6296,7 @@
               "top": 99.53,
               "bottom": 95.04,
               "date": "2025-09-19",
-              "distancePct": 57.743,
+              "distancePct": 56.522,
               "insideZone": false
             },
             {
@@ -6304,7 +6304,7 @@
               "top": 121.31,
               "bottom": 119.48,
               "date": "2025-07-24",
-              "distancePct": 98.307,
+              "distancePct": 96.772,
               "insideZone": false
             },
             {
@@ -6312,13 +6312,13 @@
               "top": 134.26,
               "bottom": 129.14,
               "date": "2024-12-05",
-              "distancePct": 114.34,
+              "distancePct": 112.681,
               "insideZone": false
             }
           ]
         },
         "1wk": {
-          "lastPrice": 60.25,
+          "lastPrice": 60.72,
           "lastBarDate": "2026-11-30",
           "swingTrend": "BULLISH",
           "internalTrend": "BULLISH",
@@ -6332,7 +6332,7 @@
             "top": 33.55,
             "bottom": 31.02,
             "date": "2026-09-28",
-            "distancePct": 44.315,
+            "distancePct": 44.746,
             "insideZone": false
           },
           "bullishOrderBlocks": [
@@ -6341,7 +6341,7 @@
               "top": 33.55,
               "bottom": 31.02,
               "date": "2026-09-28",
-              "distancePct": 44.315,
+              "distancePct": 44.746,
               "insideZone": false
             },
             {
@@ -6349,7 +6349,7 @@
               "top": 21.19,
               "bottom": 18.325,
               "date": "2020-06-29",
-              "distancePct": 64.83,
+              "distancePct": 65.102,
               "insideZone": false
             },
             {
@@ -6357,7 +6357,7 @@
               "top": 14.02,
               "bottom": 9.97,
               "date": "2020-03-16",
-              "distancePct": 76.73,
+              "distancePct": 76.91,
               "insideZone": false
             }
           ],
@@ -6367,7 +6367,7 @@
               "top": 76.29,
               "bottom": 69.29,
               "date": "2025-12-01",
-              "distancePct": 15.004,
+              "distancePct": 14.114,
               "insideZone": false
             },
             {
@@ -6375,7 +6375,7 @@
               "top": 121.31,
               "bottom": 114.77,
               "date": "2025-07-21",
-              "distancePct": 90.49,
+              "distancePct": 89.015,
               "insideZone": false
             },
             {
@@ -6383,7 +6383,7 @@
               "top": 127.42,
               "bottom": 124.61,
               "date": "2025-01-06",
-              "distancePct": 106.822,
+              "distancePct": 105.221,
               "insideZone": false
             }
           ]
